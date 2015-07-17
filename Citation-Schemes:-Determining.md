@@ -6,4 +6,4 @@ The (imperfect) workflow currently used is:
 
 2. Check [perseuscts.xml](https://github.com/PerseusDL/catalog_data/blob/master/perseus/perseuscts.xml) for the work, to see if there's a citationMapping element for the work that makes more sense. If so, use that for the time being. If not, proceed to step 3.
 
-3. Ask an expert. See [Questions and Decisions: Asking and Reaching](Questions-and-Decisions:-Asking-and-Reaching).
+3. Ask an expert. See [Questions and Decisions: Asking and Reaching](Questions-and-Decisions:-Asking-and-Reaching)
