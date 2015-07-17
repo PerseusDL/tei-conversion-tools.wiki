@@ -1,4 +1,4 @@
-This page assumes that you have a file, that you don't feel yourself to be an academic authority on the text contained in the file, and that you want to know what the canonical citation scheme is for the text, in order to modify the XML appropriately and [write a working reference declaration](Reference-Declarations-(refsDecl)).
+This page assumes that you have a text file that you're trying to convert to CTS compliance, that you understand [the basic markup requirements for CTS compliance](CTS-Compliance:-Basic-(and-Abstracted)-Markup-Requirements), that you don't feel yourself to be an academic authority on the text contained in the file, and that you want to know what the canonical citation scheme is for the text, in order to modify the XML appropriately and [write a working reference declaration](Reference-Declarations-(refsDecl)).
 
 The (imperfect) workflow currently used is:
 
