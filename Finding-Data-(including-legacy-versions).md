@@ -14,11 +14,11 @@ _The atom links for particular editions or works are frequently the most helpful
 _You'll need to have a Tufts UTLN to gain access to the CVS repos with legacy data, or ask someone with access to find the file for you. If you choose to do the latter, find out the CVS file name from [The P4 to P5 Text Migration Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/pubhtml), and [enter an issue in the appropriate Git Repo](Questions-and-Decisions,-Asking-and-Reaching)._
 
 *  The Perseus canonical repos  
-_The Perseus canonical repos are kept in [the PerseusDL Github account](https://github.com/PerseusDL), organized by language of the original edition. For example, canonical repos available right now include:  
+_The Perseus canonical repos are kept in [the PerseusDL Github account](https://github.com/PerseusDL), organized by language of the original edition. For example, canonical repos available right now include:_  
     * [canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) for Latin literature
     * [canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit) for Ancient Greek literature
     * [canonical-itaLit](https://github.com/PerseusDL/canonical-itaLit) for Italian literature
     * [canonical-norseLit](https://github.com/PerseusDL/canonical-norseLit) for Norse literature (which, by the way, is fully EpiDoc/CTS compliant, fairly large, and would make an excellent best-case repo for testing services)
     * [canonical-angLit](https://github.com/PerseusDL/canonical-angLit) for Old English literature
-    * [canonical-farsiLit](https://github.com/PerseusDL/canonical-farsiLit) for Farsi literature_
+    * [canonical-farsiLit](https://github.com/PerseusDL/canonical-farsiLit) for Farsi literature
 
