@@ -3,7 +3,7 @@
 The overview of changes to be made to Perseus P4 documents to make the EpiDoc-based P5 can be found in the spreadsheet [Perseus P4 to EpiDoc-based P5](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/pubhtml), edited by Simona Stoyanova, who is also an author of the [EpiDoc Guidelines](http://www.stoa.org/epidoc/gl/latest/). 
 
 #Current Workflow
-Because there is still no consensus on some of these changes, there is no one streamlined workflow for a Perseus P4 to EpiDoc conversion. However, here are the scripts required to convert a legacy Perseus document to EpiDoc compliance:
+There is not yet one streamlined workflow for a Perseus P4 to EpiDoc conversion. A prerequisite for creating one will definitely require finalizing the changes to be made. However, here are some of the scripts currently used when to converting a legacy Perseus document to EpiDoc compliance:
 
 * [fix-misc.pl](https://github.com/PerseusDL/tei-conversion-tools/blob/master/perl/fix-misc.pl) makes sure that the text element has an attribute noting the language of the text, in addition to making sure line elements are sequentially numbered. However, be sure to read the use restrictions in the comment of this script, since it can only be used on texts with a particular, line-based citation scheme. 
 
@@ -14,7 +14,9 @@ Because there is still no consensus on some of these changes, there is no one st
     * id attributes aren't yet converted to xml:id attributes
     * The current trackChanges() function in the script for adding a new line to the revisionDesc element can cause [invalid XML and other problems](Invalid-XML-or-Incomplete-(%3F)-Data), and needs to be completely rewritten.
 
-*[currentTransforms.txt](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/currentTransforms.txt) is essentially just a machine-actionable version of [the P4 to P5 spreadsheet](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/pubhtml), and is required for [epidocConversions.scala](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/epidocConversions.scala) to run. It could also be used to build a new, more streamlined workflow. 
+* [currentTransforms.txt](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/currentTransforms.txt) is essentially just a machine-actionable version of [the P4 to P5 spreadsheet](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/pubhtml), and is required for [epidocConversions.scala](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/epidocConversions.scala) to run. It could also be used to build a new, more streamlined workflow.
+
+As of right now, the above scripts are used as an aid to a fundamentally manual process. All files are checked and manually corrected, so any problems resulting from the scripts above shouldn't appear too often at scale. One exception to this is the stripping of the Perseus DTD, as this problem may also appear in files that were split from larger files. See [Invalid XML or Incomplete (?) Data](Invalid-XML-or-Incomplete-(%3F)-Data) for more on scripting-workflow-based problems that may appear at a wider scale. 
 
 #Future Needs
 
