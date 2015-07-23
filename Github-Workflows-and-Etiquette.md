@@ -2,6 +2,12 @@
 
 ##Working on Git repos from the Desktop
 
+Choose whether you're going to start off using a Graphical User Interface (GUI), such as Github for Windows, Github for Mac, or SourceTree, or the command line. You can also use a combination. 
+
+###With a GUI
+
+###From the command line
+
 ##Editing a particular text
 
 * _If you're making corrections to an existing text..._
@@ -24,12 +30,3 @@
 
 
 
-Describe them (using Gernot's email as launch point?)
-
-+
-
-1) make a correction to an existing file
-
-2) move an existing file to a new urn (i.e. for the P4-P5 conversion)
-
-3) add a new file for a new urn 
