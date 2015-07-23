@@ -16,6 +16,8 @@ Choose whether you're going to start off using a Graphical User Interface (GUI),
 
 ###With a GUI
 
+I (@srdee) recommend and have been using [SourceTree](https://www.sourcetreeapp.com/), so that's what I'd recommend for a GUI. It's available for both Mac and Windows. 
+
 ###From the command line
 
 ##Editing a particular text
