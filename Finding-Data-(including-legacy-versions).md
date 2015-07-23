@@ -1,4 +1,4 @@
-This page assumes you know the legacy Perseus document name for a particular file and are trying to find it's URN and/or location in the CVS repo, or the other way around. 
+This page assumes you know the legacy Perseus document name for a particular primary source file and are trying to find it's URN and/or location in the CVS repo, or the other way around. For secondary sources the process is much the same, but please also see [the wiki page dedicated to secondary sources](Secondary-Sources-(including-Intros,-Conclusions,-Summaries,-Commentaries-and-Dictionaries).
 
 Some resources that are most frequently helpful in finding files and document names include:
 
