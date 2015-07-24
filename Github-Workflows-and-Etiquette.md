@@ -24,7 +24,7 @@ Once SourceTree is downloaded and installed, open it up. It'll guide you through
 
 In an internet browser, navigate to the Perseus repo you want to work on, for example, the canonical repository of Latin literature at [https://github.com/PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit). In the upper righthand corner of this page, you'll see a box that says "Fork". Click on it, and then select your personal account. Github will create a copy of the repository in your account. So if your username is "Perseus-editor", you'll end up with a copy of the repo at https://github.com/Perseus-editor/canonical-latinLit (this is currently an empty link, because there's no such user). 
 
-After you've forked the repo, re-open or return to SourceTree on your Desktop. Click on File and then New/Clone. When the New/Clone window opens, click on the +New Repository button at the top, and then click on "Clone from URL". Copy URL of your copy of the repo into the Source URL field, for example https://github.com/Perseus-editor/canonical-latinLit. The Destination Path is where the repository will end up on your computer--feel free to modify the path so that the repository ends up in a convenient place, for example in a dedicated "Development" folder. When you're finished, click "Clone", and the repository should download to your computer. If all of these steps completely successfully, you're ready to proceed to step 2, editing a particular text. 
+After you've forked the repo, re-open or return to SourceTree on your Desktop. Click on File and then New/Clone. When the New/Clone window opens, click on the +New Repository button at the top, and then click on "Clone from URL". Copy URL of your copy of the repo into the Source URL field, for example https://github.com/Perseus-editor/canonical-latinLit. The Destination Path is where the repository will end up on your computer--feel free to modify the path so that the repository ends up in a convenient place, for example in a dedicated "Development" folder. When you're finished, click "Clone", and the repository should download to your computer. If all of these steps completed successfully, you're ready to proceed to step 2, editing a particular text. 
 
 ###From the command line
 
@@ -34,6 +34,11 @@ In an internet browser, navigate to the Perseus repo you want to work on, for ex
 
 Open Terminal (on Mac) or the Command Prompt (on Windows or Linux), and type `git clone https://github.com/Perseus-editor/canonical-latinLit` (or whatever your username and repo combination are). 
 
+Then navigate to the repo you just cloned via the command line, probably using a combination of `cd` and `ls` commands. For more help on this, see [the Github instructions for forking a repo](https://help.github.com/articles/fork-a-repo/). 
+
+Once you're in the repo via the command line, type `git remote add upstream https://github.com/PerseusDL/canonical-latinLit.git` (or whatever Perseus repo you cloned). You can find the correct URL by navigating to the Perseus repo in a web browser, and then clicking on the "HTTPS clone URL" on the righthand side of the page. 
+
+If all of these steps completely successfully, you're ready to proceed to step 2, editing a particular text. 
 
 ## 2. Editing a particular text
 
