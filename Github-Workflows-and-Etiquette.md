@@ -38,17 +38,23 @@ Then navigate to the repo you just cloned via the command line, probably using a
 
 Once you're in the repo via the command line, type `git remote add upstream https://github.com/PerseusDL/canonical-latinLit.git` (or whatever Perseus repo you cloned). You can find the correct URL by navigating to the Perseus repo in a web browser, and then clicking on the "HTTPS clone URL" on the righthand side of the page. 
 
-If all of these steps completely successfully, you're ready to proceed to step 2, editing a particular text. 
+If all of these steps completely successfully, you're ready to proceed to step 2, editing a particular text. If you need more help, feel free to consult see [the Github instructions for forking a repo](https://help.github.com/articles/fork-a-repo/). 
 
 ## 2. Editing a particular text
 
-* _If you're making corrections to an existing text..._
+### With a GUI
 
-* _If you're adding a new text..._
+### From the command line
 
 ## 3. Keeping track of progress
 
 ## 4. Asking questions and getting help
+
+For questions or problems about data, feel free to enter a Git issue in the repo you're editing. For example, if you're working on PerseusDL/canonical-latinLit, feel free to navigate to https://github.com/PerseusDL/canonical-latinLit/issues and click on the green "New Issue" button to enter your issue (but be sure there's not already an issue for the same problem!). 
+
+For questions or problems about scripts or data conversion tools, feel free to enter a Git issue in this repo: https://github.com/PerseusDL/tei-conversion-tools/issues
+
+For other questions and problems, see [Questions and Decisions, Asking and Reaching](Questions-and-Decisions,-Asking-and-Reaching).
 
 
 
