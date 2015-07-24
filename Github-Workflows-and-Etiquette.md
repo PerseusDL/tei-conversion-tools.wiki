@@ -12,7 +12,7 @@
 
 I'm assuming, here, that you've already signed up for a Github account and username, or are able to do so. If you aren't already signed up, please sign up. 
 
-##Working on Git repos from the Desktop
+## 1. Working on Git repos from the Desktop
 
 ###With a GUI
 
@@ -24,19 +24,19 @@ Once SourceTree is downloaded and installed, open it up. It'll guide you through
 
 In an internet browser, navigate to the Perseus repo you want to work on, for example, the canonical repository of Latin literature at [https://github.com/PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit). In the upper righthand corner of this page, you'll see a box that says "Fork". Click on it, and then select your personal account. Github will create a copy of the repository in your account. So if your username is "Perseus-editor", you'll end up with a copy of the repo at https://github.com/Perseus-editor/canonical-latinLit (this is currently an empty link, because there's no such user). 
 
-After you've forked the repo, re-open or return to SourceTree on your Desktop. Click on File and then New/Clone. When the New/Clone window opens, click on the +New Repository button at the top, and then click on "Clone from URL". Copy URL of your copy of the repo into the Source URL field, for example https://github.com/Perseus-editor/canonical-latinLit. The Destination Path is where the repository will end up on your computer--feel free to modify the path so that the repository ends up in a convenient place, for example in a dedicated "Development" folder. When you're finished, click "Clone", and the repository should download to your computer. 
+After you've forked the repo, re-open or return to SourceTree on your Desktop. Click on File and then New/Clone. When the New/Clone window opens, click on the +New Repository button at the top, and then click on "Clone from URL". Copy URL of your copy of the repo into the Source URL field, for example https://github.com/Perseus-editor/canonical-latinLit. The Destination Path is where the repository will end up on your computer--feel free to modify the path so that the repository ends up in a convenient place, for example in a dedicated "Development" folder. When you're finished, click "Clone", and the repository should download to your computer. If all of these steps completely successfully, you're ready to proceed to step 2, editing a particular text. 
 
 ###From the command line
 
-##Editing a particular text
+## 2. Editing a particular text
 
 * _If you're making corrections to an existing text..._
 
 * _If you're adding a new text..._
 
-##Keeping track of progress
+## 3. Keeping track of progress
 
-##Asking questions and getting help
+## 4. Asking questions and getting help
 
 
 
