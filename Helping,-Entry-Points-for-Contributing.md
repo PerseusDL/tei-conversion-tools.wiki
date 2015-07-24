@@ -1,14 +1,14 @@
-#For people **with Ancient Latin/Greek knowledge** and **little to no scripting ability**:
+#For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 -Breathmark logic
 -identification of canonical citation schemes (page break problem)
 
-#For people **with scripting ability** and **little to no knowledge of Ancient Latin/Greek**:
+#For people _**with scripting ability**_ and _**little to no knowledge of Ancient Latin/Greek**_:
 
 -XSLT for EpiDoc flavor
 
-#For people **with Ancient Latin/Greek knowledge** and **some scripting ability**:
+#For people _**with Ancient Latin/Greek knowledge**_ and _**some scripting ability**_:
 
-#For people **with little to no Ancient Latin/Greek knowledge** and **little to no scripting ability**:
+#For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
-#For people with knowledge of library procedures and metadata: 
+#For people _with knowledge of library procedures and metadata_: 
