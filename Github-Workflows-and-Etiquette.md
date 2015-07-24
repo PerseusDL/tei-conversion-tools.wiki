@@ -28,6 +28,13 @@ After you've forked the repo, re-open or return to SourceTree on your Desktop. C
 
 ###From the command line
 
+Follow [the instructions here to install Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
+In an internet browser, navigate to the Perseus repo you want to work on, for example, the canonical repository of Latin literature at [https://github.com/PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit). In the upper righthand corner of this page, you'll see a box that says "Fork". Click on it, and then select your personal account. Github will create a copy of the repository in your account. So if your username is "Perseus-editor", you'll end up with a copy of the repo at https://github.com/Perseus-editor/canonical-latinLit (this is currently an empty link, because there's no such user). 
+
+Open Terminal (on Mac) or the Command Prompt (on Windows or Linux), and type `git clone https://github.com/Perseus-editor/canonical-latinLit` (or whatever your username and repo combination are). 
+
+
 ## 2. Editing a particular text
 
 * _If you're making corrections to an existing text..._
