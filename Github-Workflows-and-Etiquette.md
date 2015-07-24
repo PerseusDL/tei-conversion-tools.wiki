@@ -42,11 +42,20 @@ If all of these steps completely successfully, you're ready to proceed to step 2
 
 ## 2. Editing a particular text
 
-### With a GUI
+If an issue in the Perseus repo already exists for the problem that you're going to resolve, great. If not, write one. For example, if you're working on PerseusDL/canonical-latinLit, feel free to navigate to https://github.com/PerseusDL/canonical-latinLit/issues and click on the green "New Issue" button to enter your issue.
+
+### With the SourceTree GUI
+
+Open up the text you want to work on in your text or XML editor of choice, for example Oxygen, and make your edits. Alternatively, make your edits programmatically. When you're done editing for the session, open up SourceTree, and navigate to the repo you're working on in SourceTree, by double-clicking on it from the New/Clone window. 
+
 
 ### From the command line
 
 ## 3. Keeping track of progress
+
+Be sure you're following [procedures for tracking data](Tracking-Data), and committing these changes as well. 
+
+Also please be sure each commit references an issue that it's resolving, and each issue is closed with the number of the commit that closed it. 
 
 ## 4. Asking questions and getting help
 
