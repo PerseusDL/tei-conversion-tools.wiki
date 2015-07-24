@@ -44,9 +44,15 @@ If all of these steps completely successfully, you're ready to proceed to step 2
 
 If an issue in the Perseus repo already exists for the problem that you're going to resolve, great. If not, write one. For example, if you're working on PerseusDL/canonical-latinLit, feel free to navigate to https://github.com/PerseusDL/canonical-latinLit/issues and click on the green "New Issue" button to enter your issue.
 
-### With the SourceTree GUI
+### With the SourceTree and Github GUIs
 
 Open up the text you want to work on in your text or XML editor of choice, for example Oxygen, and make your edits. Alternatively, make your edits programmatically. When you're done editing for the session, open up SourceTree, and navigate to the repo you're working on in SourceTree, by double-clicking on it from the New/Clone window. 
+
+Under "unstaged files" you should see the files you changed. Drag and drop the ones you want to commit into the upper window. In the box at the bottom that says "Commit message", type the message that communicates the contents of the commit. Click "commit". At the top of the window, click "Push" and then click "OK". 
+
+Open your copy of the repository in a web browser, for example https://github.com/Perseus-editor/canonical-latinLit. Click "Compare". You should see your changes. Click the green "Create pull request" button, and write a message describing your changes, making sure you copy the link to the issue you entered describing the problem. 
+
+If you completely resolved the issue with your commit, feel free to go close the issue, citing the commit number that closed it. You can figure out this commit number by clicking on the clock near the top of the main page of the repo, that says a number and then "commits". For example, "*clock icon* 999 commits". If you click on that, you'll see a list of commits with their commit numbers. 
 
 
 ### From the command line
