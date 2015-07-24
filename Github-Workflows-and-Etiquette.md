@@ -10,13 +10,21 @@
 
 #If you have little to no knowledge of Git (the long version):
 
-##Working on Git repos from the Desktop
+I'm assuming, here, that you've already signed up for a Github account and username, or are able to do so. If you aren't already signed up, please sign up. 
 
-Choose whether you're going to start off using a Graphical User Interface (GUI), such as Github for Windows, Github for Mac, or SourceTree, or the command line. You can also use a combination. 
+##Working on Git repos from the Desktop
 
 ###With a GUI
 
 I (@srdee) recommend and have been using [SourceTree](https://www.sourcetreeapp.com/), so that's what I'd recommend for a GUI. It's available for both Mac and Windows. 
+
+Choose whether you're going to start off using a Graphical User Interface (GUI), such as Github for Windows, Github for Mac, or SourceTree, or the command line. You can also use a combination. 
+
+Once SourceTree is downloaded and installed, open it up. It'll guide you through steps to sync your SourceTree software with your Git account. 
+
+In an internet browser, navigate to the Perseus repo you want to work on, for example, the canonical repository of Latin literature at [https://github.com/PerseusDL/canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit). In the upper righthand corner of this page, you'll see a box that says "Fork". Click on it, and then select your personal account. Github will create a copy of the repository in your account. So if your username is "Perseus-editor", you'll end up with a copy of the repo at https://github.com/Perseus-editor/canonical-latinLit. 
+
+After you've forked the repo, re-open or return to SourceTree on your Desktop. Click on File and then New/Clone. When the New/Clone window opens, click on the +New Repository button at the top, and then click on "Clone from URL". Copy URL of your copy of the repo into the Source URL field, for example https://github.com/Perseus-editor/canonical-latinLit. The Destination Path is where the repository will end up on your computer--feel free to modify the path so that the repository ends up in a convenient place, for example in a dedicated "Development" folder. When you're finished, click "Clone", and the repository should download to your computer. 
 
 ###From the command line
 
