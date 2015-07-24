@@ -1,6 +1,6 @@
 #For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
--Breathmark logic
+-Breathmark logic  
 -identification of canonical citation schemes (page break problem)
 
 #For people _**with scripting ability**_ and _**little to no knowledge of Ancient Latin/Greek**_:
