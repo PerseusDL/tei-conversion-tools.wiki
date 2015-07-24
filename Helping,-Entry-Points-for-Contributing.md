@@ -1,3 +1,5 @@
+_**Note for contributors to this list: ideally all entry points should reference a Git issue**_
+
 #For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 -Breathmark logic  
