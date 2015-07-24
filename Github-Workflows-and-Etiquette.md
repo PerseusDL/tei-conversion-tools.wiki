@@ -51,6 +51,20 @@ Open up the text you want to work on in your text or XML editor of choice, for e
 
 ### From the command line
 
+`git checkout -b BRANCH_NAME` (where branch name is whatever you want to call the branch for this set of edits)
+
+Edit your files. 
+
+When done:
+
+`git checkout master`
+
+`git pull upstream master`
+
+`git checkout BRANCH_NAME`
+
+`git rebase master`
+
 ## 3. Keeping track of progress
 
 Be sure you're following [procedures for tracking data](Tracking-Data), and committing these changes as well. 
