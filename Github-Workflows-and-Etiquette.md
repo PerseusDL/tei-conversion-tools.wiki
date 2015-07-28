@@ -3,7 +3,12 @@
 -Enter an issue in the repo for the problem you're about to address.  
 -Fork the repo.  
 -Create a new branch (if you believe it's warranted, or just work on the master branch).  
--Fix your problem--change the filename to [reflect a new URN](Assigning-and-Updating-URNs) if you believe the changes to be significant enough (such as an update to EpiDoc). If this is the case, make sure you [reserve the new URN in the Catalog and update the tracking file](Assigning-and-Updating-URNs)!   
+-Fix your problem
+  - N.B. significant changes may indicate the need for a new CTS URN. Exactly when a new URN is required is ultimately the decision of the Perseus editorial board and if you are unsure [please check first](Questions-and-Decisions,-Asking-and-Reaching). Update from P4 to P5/Epidoc/CTS *does* require a new URN. 
+  - If your change warrants a new URN:
+    1. [reserve the new URN in the Catalog and update the tracking file](Assigning-and-Updating-URNs)!   
+    2. change the filename to [reflect a new URN](Assigning-and-Updating-URNs) 
+
 -Commit, referencing the issue you just addressed.  
 -Send a pull request for the commit that fixed the problem, again referencing the issue.  
 -Once it's been accepted, close the issue with reference to the commit. 
