@@ -2,7 +2,7 @@ The first means of contact should always be to [enter a Git issue](https://guide
 
 However, deciding what repo to submit a Git issue in is not always straightforward. 
 
-**_If your question is about a particular text_**, submit the issue [in the appropriate canonical repo](Finding-Data-(including-legacy-versions)). If the file or text is not yet on Github, the appropriate canonical repo is the repository that reflects the original language of the text. 
+**_If your question is about a particular text_**, submit the issue [in the appropriate canonical repo](Finding-Data-(including-legacy-versions)#Canonical-repos). If the file or text is not yet on Github, the appropriate canonical repo is the repository that reflects the original language of the text. 
 
 _**If your question is about conversion routines to CTS and EpiDoc compliance**_, submit the issue [in the tei-conversion-tools](https://github.com/PerseusDL/tei-conversion-tools/issues) repo. 
 
