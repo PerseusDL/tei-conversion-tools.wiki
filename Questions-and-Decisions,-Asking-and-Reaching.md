@@ -8,14 +8,16 @@ _**If your question is about conversion routines to CTS and EpiDoc compliance**_
 
 There are a number of projects in the Perseus ecosystem, many of which have Github repositories that also serve as pathways to communication. These include:
 
-* [The Open Philology Project](https://github.com/OpenPhilology), including repositories for Greek OCR
+* [The Open Philology Project](https://github.com/OpenPhilology), including repositories for Greek OCR.
 
-* [The Alpheios Project](https://github.com/alpheios-project), including the Arethusa annotation environment
+* [The Alpheios Project](https://github.com/alpheios-project), including the Arethusa annotation environment.
 
-* [The Perseids Project](https://github.com/perseids-project), including [the perseids_docs wiki](https://github.com/perseids-project/perseids_docs/wiki) of developer documentation
+* [The Perseids Project](https://github.com/perseids-project), including [the perseids_docs wiki](https://github.com/perseids-project/perseids_docs/wiki) of developer documentation.
 
-* [Capitains](https://github.com/Capitains) CTS services, including a [Capitains.github.io](http://capitains.github.io/) publication of documentation
+* [Capitains](https://github.com/Capitains) CTS services, including a [Capitains.github.io](http://capitains.github.io/) publication of documentation.
 
-* [The Open Greek and Latin Project](https://github.com/OpenGreekAndLatin) with more text and image data in various states
+* [The Open Greek and Latin Project](https://github.com/OpenGreekAndLatin) with more text and image data in various states.
 
 Please don't hesitate to submit Git issues with questions, but also please perform due diligence to make sure your question or problem doesn't already exist. Whenever possible, please be general in your phrasing. For example, "textgroup X has Y problem", where Y problem isn't something in [the tracking files](Tracking-Data), instead of submitting issues for Y problem for each text in textgroup X. 
+
+Please be patient. 
