@@ -20,4 +20,4 @@ There are a number of projects in the Perseus ecosystem, many of which have Gith
 
 Please don't hesitate to submit Git issues with questions, but also please perform due diligence to make sure your question or problem doesn't already exist. Whenever possible, please be general in your phrasing. For example, "textgroup X has Y problem", where Y problem isn't something in [the tracking files](Tracking-Data), instead of submitting issues for Y problem for each text in textgroup X. 
 
-Please be patient. 
+Please do be patient. Your issue may not be one that can be rapidly resolved. 
