@@ -1,6 +1,6 @@
 Do you have a text that's cited by line, but the lines are only numbered every five?
 
-If so, use [fix-misc.pl](https://github.com/PerseusDL/tei-conversion-tools/blob/master/perl/fix-misc.pl).
+If so, use [fix-misc.pl](https://github.com/PerseusDL/tei-conversion-tools/blob/master/perl/fix-misc.pl), in [the Perl folder](https://github.com/PerseusDL/tei-conversion-tools/tree/master/perl) of this repo.
 
 Run `perl fix-misc.pl` in [your command line](http://www.davidbaumgold.com/tutorials/command-line/) for a usage message.
 
