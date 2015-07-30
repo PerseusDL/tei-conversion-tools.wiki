@@ -1,1 +1,1 @@
-List relevant scripts
+[milestones_to_divs.xsl](https://github.com/PerseusDL/tei-conversion-tools/blob/master/xslt/milestones_to_divs.xsl) is the script to use for converting problematic milestones into CTS (though not necessarily EpiDoc!) compliant divs. It can be found in [the XSLT folder](https://github.com/PerseusDL/tei-conversion-tools/tree/master/xslt) of this repo. 
