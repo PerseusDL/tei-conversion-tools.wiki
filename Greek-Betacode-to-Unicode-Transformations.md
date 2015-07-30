@@ -38,7 +38,7 @@ For more on these problems and various thoughts on how to go about solving them,
 
 At some point, someone will need to write logic and code that fixes some of the problems introduced in the process of encoding and converting.
 
-Before tackling this in depth, please see the email exchange sent between Dr. Giuseppe Celano ([@gcelano](https://github.com/gcelano)), Frederik Baumgardt ([@fbaumgardt](https://github.com/fbaumgardt)), and Bridget Almas ([@balmas](https://github.com/balmas)), presented and edited below:
+Before tackling this in depth, please read the following email exchange between Dr. Giuseppe Celano ([@gcelano](https://github.com/gcelano)), Frederik Baumgardt ([@fbaumgardt](https://github.com/fbaumgardt)), and Bridget Almas ([@balmas](https://github.com/balmas)):
 
 "You are looking for a character within a text, which means that you are looking for a specific Unicode codepoint. Please do not rely on how a character is displayed (glyph) because with apostrophes and similia you very easily get confused. So what I would recommend is to use a function in your programming language that accepts Unicode codepoints.
 
