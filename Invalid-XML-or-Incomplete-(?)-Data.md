@@ -16,7 +16,7 @@ When confronted with invalid XML or if you notice that data appears to be missin
 
 * A find-and-replace operation created something very invalid and unusual. 
 
-*Other. 
+* Other. 
 
 ##Fixing
 
