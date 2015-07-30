@@ -20,7 +20,7 @@ When confronted with invalid XML or if you notice that data appears to be missin
 
 ##Fixing
 
-1) [Enter an issue](https://guides.github.com/features/issues/) in the canonical repo of the text you're editing. 
+1) [Enter an issue](https://guides.github.com/features/issues/) in the canonical repo of the text you're editing. If you know what script or process caused the problem, mention that. 
 
 2) Open in [Oxygen XML Editor](http://www.oxygenxml.com/). If it's easily apparent what's causing the invalidity, feel free to fix. For example, if the Perseus DTD header has been stripped but the EpiDoc declaration (`<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>`) hasn't yet been added, do that. For more complex problems, remember that you can [use Oxygen XML editor to find and replace within directories](http://mirror.oxygenxml.com/doc/ug-developer/index.html#topics/find-and-replace-text-in-files.html). You may need to [assign and update a new URN](Assigning-and-Updating-URNs). If you've fixed the problem and the file is now valid XML, proceed to step 7. Otherwise, proceed to step 3. 
 
@@ -38,7 +38,7 @@ When confronted with invalid XML or if you notice that data appears to be missin
 
 Incomplete XML, where, say a paragraph is missing within a section, or a date element appears to be lost, is usually caused one of the processes used by any of the number of editors working on the Perseus texts. There is always the possibility, however, that the data has been incomplete from the beginning. If you notice XML data that seems to be incomplete:
 
-1) [Enter an issue](https://guides.github.com/features/issues/) in the canonical repo of the text you're editing. 
+1) [Enter an issue](https://guides.github.com/features/issues/) in the canonical repo of the text you're editing. If you know what script or process caused the problem, mention that. 
 
 2) [Look at an old commit](https://www.atlassian.com/git/tutorials/viewing-old-commits/) within [the Git history](http://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History) of the file you're concerned about. Is the problem still there? If so, proceed to step 3. If not, proceed to step 5.
 
