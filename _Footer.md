@@ -1,1 +1,1 @@
-Still got questions? See [Questions and Decisions, Asking and Reaching](Questions-and-Decisions,-Asking-and-Reaching). 
+Got questions that aren't answered on any of these pages or their links? See [Questions and Decisions, Asking and Reaching](Questions-and-Decisions,-Asking-and-Reaching). 
