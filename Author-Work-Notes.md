@@ -49,7 +49,7 @@ chapter-section
 
 ### tlg2959-tlg007 FRAGMENTE ZU HIOB
 
-fragment (as in <div type="textpart" subtype="fragment" n="1">)
+fragment (as in div type="textpart" subtype="fragment" n="1")
 
 ### tlg2959-tlg008 EK TOY ΠEPI ΜΑΡΤΥΡΩN ΛΟΓΩΝ
 
