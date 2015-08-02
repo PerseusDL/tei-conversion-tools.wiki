@@ -12,11 +12,16 @@ This also has an alternate pagination (Allatius) encoded as <milestone unit="alt
 There are LB milestones that list the number of lines on the Allatius page but I have not done anything with these. 
 
 ### tlg2959-tlg002 ΜΕΘΟΔΙΟΥ ΠΕΡΙ ΤΟΥ ΛΓΤΕΞΟΥΣΙΟΥ
+
 chapter-section
 
 ### no-identifier METHODIUS ÜBER DAS LEBEN UND DIE VERNÜNFTIGE HANDLUNG
 
 This work does not exist in Greek. What we have is a German translation of an Old Church Slavonic translation derived from the original Greek. Thus, this does not show up in the TLG Canon.
 
+### tlg2959-tlg003 ΜΕΞΟΔΙΟΥ ΑΓΛΑΟΦΩΝ Η ΠΕΡΙ ΑΝΑΣΤΑΣΕΩΣ
 
+book-chapter-section
+
+Parts of this work consist of German translations of Old Church Slavonic, as well as summaries from Origen and Proclus. This requires considerable thought so that we can properly encode the origin of the various chunks.
 
