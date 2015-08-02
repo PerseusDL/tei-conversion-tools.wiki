@@ -25,3 +25,36 @@ book-chapter-section
 
 Parts of this work consist of German translations of Old Church Slavonic, as well as summaries from Origen and Proclus. This requires considerable thought so that we can properly encode the origin of the various chunks.
 
+### no-identifier METHODIUS ÜBER DIE UNTERSCHEIDUNG DER SPEISE. UND ÜBER DIE JUNGE KUH, WELCHE IM
+LEVITICUS ÄHNT WIRD, MIT DEREN ASCHE DIE SÜNDER BESPRENGT
+
+chapter-section
+
+### tlg2959-tlg004 METHODIUS AN (ZU) SISTELIUS, ÜBER DEN AUSSATZ
+
+chapter-section
+
+A mixture of German translation and Greek -- another complex work that will require considerable thought.
+German translation from OCS.
+
+### no-identifier
+
+chapter-section
+
+Another translation from the OCS.
+
+### tlg2959-tlg006 EK ΤΩΝ ΚATA ΠΟΡΦΥΡΙΟΥ
+
+chapter-section
+
+### tlg2959-tlg007 FRAGMENTE ZU HIOB
+
+fragment (as in <div type="textpart" subtype="fragment" n="1">)
+
+### tlg2959-tlg008 EK TOY ΠEPI ΜΑΡΤΥΡΩN ΛΟΓΩΝ
+
+fragment
+
+### tlg2959-tlg010 Fragmente ohne nähere Bestimmung.
+
+fragment
