@@ -78,11 +78,11 @@ When done:
 
 ## 3. Sending a pull request
 
-After you've committed your changes to your own copy of the repo, you'll need to send a pull request to enter those changes in the Perseus repositories. Please see [the excellent Github instructions on pull requests](https://help.github.com/articles/using-pull-requests/) for help with this step. 
+After you've committed your changes to your own copy of the repo, you'll need to send a pull request to enter those changes in the Perseus repositories. Please see [the excellent Github instructions on pull requests](https://help.github.com/articles/using-pull-requests/) for help with this step.  Please make sure your pull request references the issue that sparked the edits. 
 
 ## 4. Keeping track of progress
 
-Be sure you're following [procedures for tracking data](Tracking-Data), and committing these changes as well. 
+Be sure you're following [procedures for tracking data](Tracking-Data), committing these changes, and sending pull requests for them as well. 
 
 Also please be sure each commit references an issue that it's resolving, and each issue is closed with the number of the commit that closed it. 
 
