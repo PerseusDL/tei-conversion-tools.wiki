@@ -1,5 +1,7 @@
 _**Note for contributors to this list: ideally all entry points should reference a Git issue**_
 
+The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, or interested hobbyists. 
+
 ##For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 * [Figuring out the logic for a programmatic solution to the Ancient Greek UTF-8 errors](Greek-Betacode-to-Unicode-Transformations) 
