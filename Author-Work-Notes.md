@@ -68,3 +68,29 @@ cts: homily-section
 milestones: altpage1 marks page breaks in an alternate edition; mspage tracks recto and verso pages
 
 ## tlg2042-tlg084 Fragments from the Philokalia
+
+cts: fragment-section
+
+## tlg2042-tlg010 Fragments on Jeremiah from the Catena
+
+cts: fragment-section
+
+## tlg2042-tlg011 Fragmenta in Lamentationes
+
+cts: fragment-section
+
+## tlg2042-tlg012 Fragmentum in Lamentationes
+
+cts: fragment-section
+
+## tlg2042-tlg013 Homilia in i Reg. [i Sam.] 28.3-25
+
+cts: section
+
+## tlg2042-tlg014 Fragmenta in librum primum Regnorum
+
+cts: fragment-section
+
+## tlg2041-tlg022
+
+cts: fragment-section
