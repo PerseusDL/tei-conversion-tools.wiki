@@ -12,11 +12,15 @@ A:
 
 However, if it's possible that sentences cross Stefanous pages, then we should not make the sentences part of the citation scheme."
 
-K: ""However, if it's possible that sentences cross Stefanous pages, then we should not make the sentences part of the citation scheme."
+K: 
+
+""However, if it's possible that sentences cross Stefanous pages, then we should not make the sentences part of the citation scheme."
 
 Why? We would pinpoint the sentence more precise than before and as I said before it was not an active editorial decision that led to the sentence starting on one page and ending on another and that we ought to preserve."
 
-A:"I see only 2 possibilities here, for using Stefanous pages together with sentences which cross them, neither of which make sense to me:
+A:
+
+"I see only 2 possibilities here, for using Stefanous pages together with sentences which cross them, neither of which make sense to me:
 
 1) you have 343a.5 and 343b.1 referrring to the beginning and end of the same sentence (the 5th sentence in 343a and the 1st in 343b)
 
@@ -30,10 +34,14 @@ Of course, the problem of sentences which cross Stefanous boundaries is very pai
 
 From the purely technical standpoint, I think we will have to say that any text for which a canonical citation scheme cannot be assigned right now, for whatever reason, will not be available for loading and working with in Perseus/Perseids until after we've addressed all that are. "
 
-K: "What I am proposing it's neither of the two options. Using page numbers in a CTS system is problematic anyway. However, it is a good orientation for Plato/Aristotle, but as you correctly pointed out there are issues with incomplete sentence because of the Stephanus pages.
+K: 
+
+"What I am proposing it's neither of the two options. Using page numbers in a CTS system is problematic anyway. However, it is a good orientation for Plato/Aristotle, but as you correctly pointed out there are issues with incomplete sentence because of the Stephanus pages.
 
 So here is my suggestion: we invent a CTS system that is based on the physical Stephanus pages, but adapted to our needs by applying the simple rule: "If a sentence starts on a Stephanus page, the whole sentence (not only the start of it) belongs to that Stephanus page." That means for a better citation scheme we pretend that the page did not end where it really ends, but ends with the end of its last sentence (I attached a little drawing).
 
 It is a consistent scheme that does not confuse anybody. It would be easily expressed in CTS and XML, In addition you can still use it to cite any paper edition. Because of the page break and because it is always only one sentence, the paper-Stephanus and the digital-Stephanus are never massively out of sync. Problem solved."
 
-C: "I will look into this and come up with an opinion. "
+C: 
+
+"I will look into this and come up with an opinion. "
