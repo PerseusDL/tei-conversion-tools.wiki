@@ -1,4 +1,4 @@
-_**Note for contributors to this list: ideally all entry points should reference a Git issue**_
+_**Note for contributors to this list: ideally all entry points should reference a Git issue or other form of guidance**_
 
 The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, interested hobbyists, or longtime employees with extra time on their hands. 
 
