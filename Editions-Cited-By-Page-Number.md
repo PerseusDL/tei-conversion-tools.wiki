@@ -1,6 +1,6 @@
 This is an open question. 
 
-The following exchange between Dr. Thomas Koentges, a researcher at the University of Leipzig, and Bridget Almas, lead developer, might be helpful when thinking this through:
+The following exchange between Dr. Thomas Koentges, a researcher at the University of Leipzig, and Bridget Almas, lead developer, might be helpful when deciding how to handle these texts:
 
 K: 
 
