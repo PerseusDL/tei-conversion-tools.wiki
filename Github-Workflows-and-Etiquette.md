@@ -89,7 +89,7 @@ Also please be sure each commit references an issue that it's resolving, and eac
 
 ## 5. Remaining in communication. 
 
-Please check your notifications regularly. To do so, click on the small inbox icon in the upper righthand corner. Click on the word "Participating" in the lefthand sidebar to view and respond to those threads where you've been mentioned. 
+Please check your notifications regularly. To do so, click on the small inbox icon in the upper righthand corner. Click on the word "Participating" in the lefthand sidebar to view and respond to those threads where you've been mentioned, especially those with a green "i" in a circle, because those are issues that are still open. 
 
 ## 6. Asking questions and getting help
 
