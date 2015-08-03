@@ -40,20 +40,25 @@ At some point, someone will need to write logic and code that fixes some of the 
 
 Before tackling this in depth, please read the following email exchange between Dr. Giuseppe Celano ([@gcelano](https://github.com/gcelano)), Frederik Baumgardt ([@fbaumgardt](https://github.com/fbaumgardt)), and Bridget Almas ([@balmas](https://github.com/balmas)):
 
+[@gcelano](https://github.com/gcelano):
+
 "You are looking for a character within a text, which means that you are looking for a specific Unicode codepoint. Please do not rely on how a character is displayed (glyph) because with apostrophes and similia you very easily get confused. So what I would recommend is to use a function in your programming language that accepts Unicode codepoints.
 
 The cleanest way to do this, in my opinion, would be to analyze all not-letter characters contained in a text (this can be easily done with a function accepting regular expressions/category escapes): this list is usually not long and allows you to identify any "strange" character belonging to "punctuation". You can then decide whether to keep it or change it.
 
 I have an XQuery for Greek which returns all characters that do not belong to a set specified by me (which basically includes all letters of the Greek alphabet I manually checked using the Unicode charts). What you get is usually a very short list of those characters that are notoriously problematic: apostrophe, semicolon/middle dot, and so on. On the basis of this you can decide if they are ok or you need to change something. 
 
-Trying to uniform these characters is really very important. A note on the apostrophe: if I remember correctly, in many texts it is encoded as Modifier Letter Apostrophe U+02BC, which may be a felicitous choice because this Unicode codepoint does not belong to Unicode punctuation, and so when you tokenize a text using Category Escapes, the character is correctly not separated by the preceding characters."      -[@gcelano](https://github.com/gcelano)
+Trying to uniform these characters is really very important. A note on the apostrophe: if I remember correctly, in many texts it is encoded as Modifier Letter Apostrophe U+02BC, which may be a felicitous choice because this Unicode codepoint does not belong to Unicode punctuation, and so when you tokenize a text using Category Escapes, the character is correctly not separated by the preceding characters."      
+
+[@fbaumgardt](https://github.com/fbaumgardt):
 
 "The solution that Giuseppe and I devised in Leipzig was to identify the segments in Betacode, transform them both with correct and incorrect rules and replace the incorrect Unicode segments with the correct ones. This, I’d like to stress, was a solution to fix the texts that you have already processed further and where a more fundamental approach would result in loss of your work.
 
 In general I suggested normalizing the Betacode before transforming it, because the root of the problem was that there appear to be dialects in circulation that cause the data corruption during the transformation. During the Hackathon Hugh and others were in agreement if I recall correctly.
 
 The specific issues that we noted so far was due to a distinction between wide and regular characters that the transformer ignored. I don’t remember the exact unicode code points, but it should be easy to find them."   
--[@fbaumgardt](https://github.com/fbaumgardt)
+
+[@balmas](https://github.com/balmas):
 
 "A few bits of additional background information which may or may not be useful.
 
@@ -66,7 +71,8 @@ The specific issues that we noted so far was due to a distinction between wide a
    - Helma's answer was (excerpted): "For apostrophe we are talking about word end - and, rarely, word beginning. In some traditions, not only word-initial rho-s but also word-internal rho-s are given breathings; e.g. ἔῤῥει for ἔρρει. No internal breathings should be affected - they should stay breathings. The problem is that data entry has conflated /apostrophes/ (occurring both at the end of words - the usual scenario like ποτʼ but also, rarely, ʼν --an elision at the beginning of the word) with /breathings. /Note that apostrophes can also be necessary following vowels. If you have a word ending in -e) in betacode this is not a breathing but an apostrophe following a vowel, like so:  εʼ. Here is an example from Oppian 1.16:τοιγὰρ <http://www.perseus.tufts.edu/hopper/morph?l=toiga%5Cr&la=greek&can=toiga%5Cr0&prior=*%29hrige/neia> ἐγὼν <http://www.perseus.tufts.edu/hopper/morph?l=e%29gw%5Cn&la=greek&can=e%29gw%5Cn0&prior=toiga%5Cr> ἔραμαι <http://www.perseus.tufts.edu/hopper/morph?l=e%29%2Framai&la=greek&can=e%29%2Framai0&prior=e%29gw%5Cn> θήρης <http://www.perseus.tufts.edu/hopper/morph?l=qh%2Frhs&la=greek&can=qh%2Frhs0&prior=e%29/ramai> κλυτὰ <http://www.perseus.tufts.edu/hopper/morph?l=kluta%5C&la=greek&can=kluta%5C1&prior=qh/rhs> δήνἐ <http://www.perseus.tufts.edu/hopper/morph?l=dh%2Fne%29&la=greek&can=dh%2Fne%290&prior=kluta%5C> ἀεῖσαι <http://www.perseus.tufts.edu/hopper/morph?l=a%29ei%3Dsai&la=greek&can=a%29ei%3Dsai0&prior=dh/ne%29>. which should be displayed as ... δήνεʼ ...  So the challenge includes defining word end correctly, and not messing up the edge instance where the whole word is ἕ.. Or getting data entry to distinguish things over vowels from things in front of or following vowels.  Apostrophes can occur in front of a word and at the end, but never inside.  Breathings can occur on the first letter -or second if the opening of a word consists of more than one vowel (εὖ), but also word-internally sometimes even if the first letter is a consonant: τἀληθῆ.  Also for rho you should go with rho and apostrophe, *unless* you are dealing with a genuine word-initial ῥ that also is the end of the word, in which case you should get both the rough breathing AND an 02BC apostrophe."
 
 3) At the time, after conferring with Greg([@gregorycrane](http://www.github.com/gregorycrane)) and and Helma, as there was a push to get the data up in GitHub in Unicode, we decided that it would be best to go ahead with the transform as it was and not try to correct for the data entry errors at the same time.  But a further complicating problem with the Perseus texts in GitHub is that they weren't all converted in the same way.  The ones that went through the Alpheios XSLT transform should at least use the right unicode chars (e.g. including the 02BC for apos) but didn't try to correct for data entry errors where breathing was used for apostrophe and vice-versa.  I don't really know what happened after that, but since my initial transform missed some of the betacode altogether, and that was processed separately using a different converter, I guess we probably have an even greater mixture of possibilities there now unfortunately. "    
--[@balmas](https://github.com/balmas)
+
+[@gcelano](https://github.com/gcelano):
 
 " I would add that another problem can be, if I remember correctly the discussion I had with [@fbaumgardt](https://github.com/fbaumgardt), the fact that the apostrophe can also stand for a closing parenthesis, which I guess in the Betacode was encoded as ")".
 
@@ -93,6 +99,6 @@ To recap, these might be the priorities:
  2) Try to see if most parenthesis error can be solved.
 
 3) Later, see if something can be made to distinguish between apostrophe and smooth  breathing (was the confusion due to the fact that they are in Betacode encoded in the same way, i.e., as ")"   ?)"      
--[@gcelano](https://github.com/gcelano)
+
 
 
