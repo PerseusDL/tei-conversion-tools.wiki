@@ -58,3 +58,13 @@ fragment
 ### tlg2959-tlg010 Fragmente ohne nähere Bestimmung.
 
 fragment
+
+# Origen (tlg2042)
+
+## tlg2042-tlg009 Homilies on Jeremiah 
+
+cts: homily-section
+
+milestones: altpage1 marks page breaks in an alternate edition; mspage tracks recto and verso pages
+
+## tlg2042-tlg084 Fragments from the Philokalia
