@@ -22,6 +22,8 @@ _**Note for contributors to this list: ideally all entry points should reference
 
 * [Work on `<refsDecls>`](Reference-Declarations-(refsDecl))
 
+* [Convert notes in Greek Betacode to UTF-8, standardizing betacode first if necessary](https://github.com/PerseusDL/canonical/issues/81)
+
 ##For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 ##For people _with knowledge of library procedures and metadata_: 
