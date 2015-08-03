@@ -26,6 +26,8 @@ The following is a list of tasks that are relatively self-contained, high priori
 
 * [Convert notes in Greek Betacode to UTF-8, standardizing betacode first if necessary](https://github.com/PerseusDL/canonical/issues/81)
 
+* [Check for missing partial secondary sources in P4 CVS repo, name them, and migrate them](https://github.com/PerseusDL/canonical-pdlrefwk/issues/1)
+
 ##For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 * [Ask an editor what manual markup tasks they have available](Questions-and-Decisions,-Asking-and-Reaching)
