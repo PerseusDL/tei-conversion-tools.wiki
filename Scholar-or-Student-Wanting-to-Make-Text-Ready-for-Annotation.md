@@ -1,6 +1,11 @@
+1. Figure out whether or not the text (or textgroup) is already ready. If yes, you're good to go. If not, proceed to step 2. 
 
+2. Figure out whether you want to complete the EpiDoc/CTS conversion yourself--fully, partially, or not at all. All you really need to convert a text is a basic capacity to edit XML in an an editor; we use [Oxygen](http://www.oxygenxml.com/). No scripting skills are needed. Scripting will definitely make your work faster, but ultimately isn't necessary for a basic conversion. If you want to attempt the conversion either fully or partially, proceed to step 3. If not, proceed to step 4. 
 
+3. Please see the page on [Workflows and Script Sequencing for Editors](Workflows-and-Script-Sequencing-for-Editors). Use the workflows page, the other resources provided in the wiki, and, if desired, [the scripts provided in the tei-conversion-tools repo](https://github.com/PerseusDL/tei-conversion-tools) to take your text(s) as far towards CTS/EpiDoc compliance as possible. If you write any new scripts, please see the page on [Adding scripts to the tei conversion tools repo](Adding-scripts-to-the-tei-conversion-tools-repo). When you've edited the text to the best of your ability, proceed to step 4. 
 
-#####For use in Perseids: 
+4. [Enter an issue](Questions-and-Decisions,-Asking-and-Reaching) in [the appropriate canonical repo](Finding-Data-(including-legacy-versions)#canonical-repos) describing what text you want to annotate or access via CTS, or what text you've been working on, and which services you're intending to use. Please provide as much detail as possible, including editor, the tlg, phi, stoa, etc number if you know it, and so on. [The Perseus Catalog](http://catalog.perseus.org/) may assist you in finding this information. If you've made any edits to the text, [send a pull request for those changes](https://help.github.com/articles/using-pull-requests/), and note that in your issue. 
+
+Note: if you plan to annotate in Perseids: 
 
 If you need help with the user interface, be sure to check out the Perseids Project [YouTube Channel](https://www.youtube.com/channel/UCQoVVobIY_92sI01Oahn-Ow/feed), [documentation and blog](http://sites.tufts.edu/perseids/). In the documentation and blog, be sure to note the Instructions and Workflows in the menus at the top of the page. If you're treebanking, please take a look at our [page with treebanking guidance.](http://www.dh.uni-leipzig.de/wo/projects/historical-languages-elearning-project/ancient-greek-and-latin-dependency-treebank-2-0/)
