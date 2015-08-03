@@ -12,6 +12,7 @@
 -Commit, referencing the issue you just addressed.  
 -Send a pull request for the commit that fixed the problem, again referencing the issue.  
 -Once it's been accepted, close the issue with reference to the commit. 
+-Keep checking your 'participating' notifications for future communication. 
 
 #If you have little to no knowledge of Git (the long version):
 
@@ -86,7 +87,11 @@ Be sure you're following [procedures for tracking data](Tracking-Data), committi
 
 Also please be sure each commit references an issue that it's resolving, and each issue is closed with the number of the commit that closed it. 
 
-## 5. Asking questions and getting help
+## 5. Remaining in communication. 
+
+Please check your notifications regularly. To do so, click on the small inbox icon in the upper righthand corner. Click on the word "Participating" in the lefthand sidebar to view and respond to those threads where you've been mentioned. 
+
+## 6. Asking questions and getting help
 
 For questions or problems about data, feel free to enter a Git issue in the repo you're editing. For example, if you're working on PerseusDL/canonical-latinLit, feel free to navigate to https://github.com/PerseusDL/canonical-latinLit/issues and click on the green "New Issue" button to enter your issue (but be sure there's not already an issue for the same problem!). 
 
