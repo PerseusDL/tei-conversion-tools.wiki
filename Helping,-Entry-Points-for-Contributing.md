@@ -10,7 +10,9 @@ _**Note for contributors to this list: ideally all entry points should reference
 
 * [XSLT for EpiDoc flavor](EpiDoc-Conversions)
 
-* [Converting legacy `<revisionDesc>` elements](Revision-Descriptions-(revisionDesc))
+* [Converting legacy `<revisionDesc>` elements](Revision-Descriptions-(revisionDesc)). 
+
+* [Checking comments and `<revisionDesc elements against P4 versions](https://github.com/PerseusDL/canonical/issues/150)
 
 * [Write UI for testing scripts and tracking files](https://github.com/Capitains/Hook/issues/1)
 
