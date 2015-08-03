@@ -1,6 +1,6 @@
 _**Note for contributors to this list: ideally all entry points should reference a Git issue**_
 
-The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, or interested hobbyists. 
+The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, interested hobbyists, or longtime employees with extra time on their hands. 
 
 ##For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
@@ -29,3 +29,5 @@ The following is a list of tasks that are relatively self-contained, high priori
 ##For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 ##For people _with knowledge of library procedures and metadata_: 
+
+* [Assign URNs to the current list of URN-less entries in the P4 to P5 spreadsheet](https://github.com/PerseusDL/tei-conversion-tools/blob/master/summary_data/urnLessEntries.json), then migrate those texts to Github under their new URNs
