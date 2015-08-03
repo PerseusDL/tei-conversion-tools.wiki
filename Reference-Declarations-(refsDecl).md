@@ -12,12 +12,13 @@ For help with the automatic insertion of a `<refsDecl>`, see the scripts below:
 
 [add-refsDecl.xsl](add-refs-decl.xsl)
 
-#Prerequisites for working with `<refsDecl>`
+#Prerequisites for working with the refsDecl element
 
 For help with understanding XPath for use in the `<refsDecl>`, please see [the W3C XPath tutorial](http://www.w3schools.com/xsl/xpath_intro.asp). 
 
 For more background on the requirements and origin of the CTS protocol, please see [the wiki page on CTS compliance](CTS-Compliance,-Basic-(and-Abstracted)-Markup-Requirements). 
 
-pointer to Thibault's documentation + W3C XPath tutorial
+#Working with multiple refsDecl elements
 
-...should we include a discussion of supporting multiple refsDecls?
+No verdict on this as of yet. Right now, choose and update only one. 
+
