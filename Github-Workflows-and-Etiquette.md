@@ -11,7 +11,7 @@
 
 -Commit, referencing the issue you just addressed.  
 -Send a pull request for the commit that fixed the problem, again referencing the issue.  
--Once it's been accepted, close the issue with reference to the commit. 
+-Once it's been accepted, close the issue with reference to the commit.   
 -Keep checking your 'participating' notifications for future communication. 
 
 #If you have little to no knowledge of Git (the long version):
