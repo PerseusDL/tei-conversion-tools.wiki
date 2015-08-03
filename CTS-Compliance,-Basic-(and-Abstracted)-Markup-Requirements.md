@@ -6,4 +6,4 @@ In order for a text to be basically CTS compliant in the Perseus environment, it
 
 If you don't know the citation scheme you should be using, see [Citation Schemes, Determining](Citation-Schemes,-Determining). 
 
-For more on the background of the CTS/CITE protocol and the services provided, please see [A gentle introduction to CTS & CITE URNs](http://www.homermultitext.org/hmt-doc/guides/urn-gentle-intro.html) or [the CTS 5.0 specification itself](http://www.homermultitext.org/hmt-docs/specifications/cts/specification.html). 
+For more on the background of the CTS/CITE protocol and the services provided, please see [A gentle introduction to CTS & CITE URNs](http://www.homermultitext.org/hmt-doc/guides/urn-gentle-intro.html) and/or [the CTS 5.0 specification itself](http://www.homermultitext.org/hmt-docs/specifications/cts/specification.html). 
