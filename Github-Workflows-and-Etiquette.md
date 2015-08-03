@@ -76,13 +76,17 @@ When done:
 
 `git rebase master`
 
-## 3. Keeping track of progress
+## 3. Sending a pull request
+
+After you've committed your changes to your own copy of the repo, you'll need to send a pull request to enter those changes in the Perseus repositories. Please see [the excellent Github instructions on pull requests](https://help.github.com/articles/using-pull-requests/) for help with this step. 
+
+## 4. Keeping track of progress
 
 Be sure you're following [procedures for tracking data](Tracking-Data), and committing these changes as well. 
 
 Also please be sure each commit references an issue that it's resolving, and each issue is closed with the number of the commit that closed it. 
 
-## 4. Asking questions and getting help
+## 5. Asking questions and getting help
 
 For questions or problems about data, feel free to enter a Git issue in the repo you're editing. For example, if you're working on PerseusDL/canonical-latinLit, feel free to navigate to https://github.com/PerseusDL/canonical-latinLit/issues and click on the green "New Issue" button to enter your issue (but be sure there's not already an issue for the same problem!). 
 
