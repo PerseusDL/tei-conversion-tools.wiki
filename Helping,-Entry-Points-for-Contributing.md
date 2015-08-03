@@ -28,6 +28,8 @@ The following is a list of tasks that are relatively self-contained, high priori
 
 ##For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
+* [Ask an editor what manual markup tasks they have available](Questions-and-Decisions,-Asking-and-Reaching)
+
 ##For people _with knowledge of library procedures and metadata_: 
 
 * [Assign URNs to the current list of URN-less entries in the P4 to P5 spreadsheet](https://github.com/PerseusDL/tei-conversion-tools/blob/master/summary_data/urnLessEntries.json), then migrate those texts to Github under their new URNs
