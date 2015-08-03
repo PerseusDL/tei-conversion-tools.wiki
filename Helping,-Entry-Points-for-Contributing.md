@@ -14,7 +14,7 @@ _**Note for contributors to this list: ideally all entry points should reference
 
 * [Write UI for testing scripts and tracking files](https://github.com/Capitains/Hook/issues/1)
 
-*[Integrate testing scripts and tracking files with Git](https://github.com/Capitains/Hook/issues/1)
+* [Integrate testing scripts and tracking files with Git](https://github.com/Capitains/Hook/issues/1)
 
 ##For people _**with Ancient Latin/Greek knowledge**_ and _**some scripting ability**_:
 
