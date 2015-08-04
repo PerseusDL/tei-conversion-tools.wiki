@@ -49,6 +49,6 @@ Note: Please be patient, it can take some time to make sure your text is valid a
 
 #####9. If you want to use this text in a particular Perseus service, please head to the page on [Scholar or Student Wanting to Make Text Ready for Annotation](Scholar-or-Student-Wanting-to-Make-Text-Ready-for-Annotation), and begin at step #2. 
 
-#####10. Please feel free to [independently test your text in the Perseus CTS environment](Testing-Data#testing-in-a-cts-environment). 
+#####10. Feel free to [independently test your text in the Perseus CTS environment](Testing-Data#testing-in-a-cts-environment). 
 
 #####11. Thanks for contributing! 
