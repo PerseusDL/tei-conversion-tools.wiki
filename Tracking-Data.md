@@ -1,4 +1,4 @@
-The process for tracking data is currently [under construction in the Python folder of this repo](https://github.com/PerseusDL/tei-conversion-tools/blob/master/python/tracking.py). This wiki page will be updated as the infrastructure is improved, and more steps are required of editors. For the time being:
+The process for tracking data is currently [under construction in the Python folder of this repo](https://github.com/PerseusDL/tei-conversion-tools/blob/master/python/tracking.py), as well as part of [Capitains/Hook](https://github.com/Capitains/Hook). This wiki page will be updated as the infrastructure is improved, and more steps are required of editors. For the time being:
 
 * Make sure that you [update and validate the `<revisionDesc>` of any file that you edit](Revision-Descriptions-(revisionDesc))
 
