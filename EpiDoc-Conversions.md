@@ -3,7 +3,15 @@
 The overview of changes to be made to Perseus P4 documents to make the EpiDoc-based P5 can be found in the spreadsheet [Perseus P4 to EpiDoc-based P5](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/pubhtml), edited by Simona Stoyanova, who is also an author of the [EpiDoc Guidelines](http://www.stoa.org/epidoc/gl/latest/). 
 
 #Current Workflow
-There is not yet one streamlined workflow for a Perseus P4 to EpiDoc conversion. A prerequisite for creating one will definitely require finalizing the changes to be made. However, here are some of the scripts currently used when to converting a legacy Perseus document to EpiDoc compliance:
+There is not yet one streamlined workflow for a Perseus P4 to EpiDoc conversion. A prerequisite for creating one will definitely require finalizing the list changes to be made. However, if you are working manually, opening [Oxygen XML editor](http://www.oxygenxml.com/) and making sure the top of the file looks like this:
+
+`<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">`
+
+...will allow Oxygen to provide editorial clues about changes that need to be made. 
+
+In addition, here are some of the scripts currently used when to converting a legacy Perseus document to EpiDoc compliance, which also provide guidance about the various steps required:
 
 * [fix-misc.pl](https://github.com/PerseusDL/tei-conversion-tools/blob/master/perl/fix-misc.pl) makes sure that the text element has an attribute noting the language of the text, in addition to making sure line elements are sequentially numbered. However, be sure to read the use restrictions in the comment of this script, since it can only be used on texts with a particular, line-based citation scheme. 
 
