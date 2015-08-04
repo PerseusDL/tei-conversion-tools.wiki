@@ -2,7 +2,7 @@ Some texts have speeches marked up using the `<speaker><sp></sp></speaker>` stru
 
 In these cases the approach we have been taking has been to remove the `<speaker><sp></sp></speaker>` and wrap the child '<p/>` or '<l/>' tags with '<said/>` tags which identify the speaker of the line in the `@who` attibute using the `xml:id` of the speaker from the `<castList/>` element in the header for the text.
 
-You can use the speakerstosaid.xslt transformation to do this, found in the xslt directory of this repo.  But note that it's currently imperfect in the following ways:
+You can use the [speakerstosaid.xslt](https://github.com/PerseusDL/tei-conversion-tools/blob/master/xslt/speakerstosaid.xsl) transformation to do this, found in the xslt directory of this repo.  But note that it's currently imperfect in the following ways:
 
 1. It creates xml:ids on the roles in any existing `castItem` elements from the text content of these elements, but doesn't verify that they are valid xml:id values
 
