@@ -21,15 +21,15 @@ For more on what EpiDoc compliance entails, see the page on [EpiDoc conversions]
 
 For an entry point into the process of CTS conversion, see the page on [CTS Compliance, Basic (and Abstract) Markup Requirements](CTS-Compliance,-Basic-(and-Abstracted)-Markup-Requirements).
 
-*See [an example of a CTS EpiDoc compliant Perseus text (prose).]
+* See [an example of a CTS EpiDoc compliant Perseus text (prose).]
 (https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng6.xml)
 
-*See [an example of a CTS EpiDoc compliant Perseus text (poetry).]
+* See [an example of a CTS EpiDoc compliant Perseus text (poetry).]
 (https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0019/tlg006/tlg0019.tlg006.perseus-grc2.xml)
 
-*See [a list of common conversions required for EpiDoc compliance.](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit?usp=sharing)
+* See [a list of common conversions required for EpiDoc compliance.](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit?usp=sharing)
 
-*See [the EpiDoc homepage](http://sourceforge.net/p/epidoc/wiki/Home/).
+* See [the EpiDoc homepage](http://sourceforge.net/p/epidoc/wiki/Home/).
 
 A few notes:
 
