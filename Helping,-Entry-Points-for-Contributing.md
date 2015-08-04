@@ -2,13 +2,15 @@ _**Note for contributors to this list: ideally all entry points should reference
 
 The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, interested hobbyists, or longtime employees with extra time on their hands. 
 
-##For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
+_**If you develop any scripts or programs as part of these tasks, please [add them to this repo](dding-scripts-to-the-tei-conversion-tools-repo)!!!!!!**_
+
+###For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 * [Figuring out the logic for a programmatic solution to the Ancient Greek UTF-8 errors](Greek-Betacode-to-Unicode-Transformations) 
 
 * [Identification of canonical citation schemes for texts cited by page number](Editions-Cited-By-Page-Number)
 
-##For people _**with scripting ability**_ and _**little to no knowledge of Ancient Latin/Greek**_:
+###For people _**with scripting ability**_ and _**little to no knowledge of Ancient Latin/Greek**_:
 
 * [XSLT for EpiDoc flavor](EpiDoc-Conversions)
 
@@ -22,7 +24,7 @@ The following is a list of tasks that are relatively self-contained, high priori
 
 * [Refine speaker to said XSLT](Speaker-to-Said)
 
-##For people _**with Ancient Latin/Greek knowledge**_ and _**some scripting ability**_:
+###For people _**with Ancient Latin/Greek knowledge**_ and _**some scripting ability**_:
 
 * [Work on `<refsDecls>`](Reference-Declarations-(refsDecl))
 
@@ -30,10 +32,10 @@ The following is a list of tasks that are relatively self-contained, high priori
 
 * [Check for missing partial secondary sources in P4 CVS repo, name them, and migrate them](https://github.com/PerseusDL/canonical-pdlrefwk/issues/1)
 
-##For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
+###For people _**with little to no Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
 * [Ask an editor what manual markup tasks they have available](Questions-and-Decisions,-Asking-and-Reaching)
 
-##For people _with knowledge of library procedures and metadata_: 
+###For people _with knowledge of library procedures and metadata_: 
 
 * [Assign URNs to the current list of URN-less entries in the P4 to P5 spreadsheet](https://github.com/PerseusDL/tei-conversion-tools/blob/master/summary_data/urnLessEntries.json), then migrate those texts to Github under their new URNs
