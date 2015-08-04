@@ -2,7 +2,7 @@ _**Note for contributors to this list: ideally all entry points should reference
 
 The following is a list of tasks that are relatively self-contained, high priority, and would serve as good entry points into the Perseus ecosystem, for students, new hires, interested hobbyists, or longtime employees with extra time on their hands. 
 
-_**If you develop any scripts or programs as part of these tasks, please [add them to this repo](dding-scripts-to-the-tei-conversion-tools-repo)!!!!!!**_
+_**If you develop any scripts or programs as part of these tasks, please [add them to this repo](Adding-scripts-to-the-tei-conversion-tools-repo)!!!!!!**_
 
 ###For people _**with Ancient Latin/Greek knowledge**_ and _**little to no scripting ability**_:
 
