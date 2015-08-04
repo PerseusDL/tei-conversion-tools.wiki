@@ -39,14 +39,16 @@ Whether you tackle the CTS or EpiDoc conversion first is up to you.
 
 #####5. Once you've taken your text as far towards CTS/EpiDoc compliance as you find possible, [track your changes](Tracking-Data), and [enter any issues](Questions-and-Decisions,-Asking-and-Reaching) for unresolved problems that _**aren't**_ already documented in the tracking files. 
 
-#####6. Commit, push to Github and [send PerseusDL/canonical a pull request for your changes](Github-Workflows-and-Etiquette#3-sending-a-pull-request). 
+#####6. Assuming you've made substantive changes, such as a conversion to CTS or EpiDoc compliance, [assign a new URN to the edition/translation](Assigning-and-Updating-URNs) and rename the file after this URN. 
+
+#####7. Commit, push to Github and [send PerseusDL/canonical a pull request for your changes](Github-Workflows-and-Etiquette#3-sending-a-pull-request). 
 
 Note: Please be patient, it can take some time to make sure your text is valid and accept your pull request!
 
-#####7. If you wrote any scripts or programs to help you with your work, please [add them to the tei conversion tools repository](Adding-scripts-to-the-tei-conversion-tools-repo).
+#####8. If you wrote any scripts or programs to help you with your work, please [add them to the tei conversion tools repository](Adding-scripts-to-the-tei-conversion-tools-repo).
 
-#####8. If you want to use this text in a particular Perseus service, please head to the page on [Scholar or Student Wanting to Make Text Ready for Annotation](Scholar-or-Student-Wanting-to-Make-Text-Ready-for-Annotation), and begin at step #2. 
+#####9. If you want to use this text in a particular Perseus service, please head to the page on [Scholar or Student Wanting to Make Text Ready for Annotation](Scholar-or-Student-Wanting-to-Make-Text-Ready-for-Annotation), and begin at step #2. 
 
-#####9. Please feel free to [independently test your text in the Perseus CTS environment](Testing-Data#testing-in-a-cts-environment). 
+#####10. Please feel free to [independently test your text in the Perseus CTS environment](Testing-Data#testing-in-a-cts-environment). 
 
-#####10. Thanks for contributing! 
+#####11. Thanks for contributing! 
