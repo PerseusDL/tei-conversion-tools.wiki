@@ -20,6 +20,8 @@ The following is a list of tasks that are relatively self-contained, high priori
 
 * [Integrate testing scripts and tracking files with Git](https://github.com/Capitains/Hook/issues/1)
 
+* [Refine speaker to said XSLT](Speaker-to-Said)
+
 ##For people _**with Ancient Latin/Greek knowledge**_ and _**some scripting ability**_:
 
 * [Work on `<refsDecls>`](Reference-Declarations-(refsDecl))
