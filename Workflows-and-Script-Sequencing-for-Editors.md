@@ -15,7 +15,7 @@ _If this poses for a problem for you, please see [TEI by Example](http://www.tei
 
 #####4. Check if the text is already CTS/EpiDoc compliant, and if not, edit it to CTS/EpiDoc compliance.
 
-To test if the text is already CTS/EpiDoc compliant, see the pages on [Testing Data](Testing-Data) and [Tracking Data](Tracking-Data). You can also eyeball it to get a rough sense--is the [EpiDoc rng](EpiDoc-Conversions) declared at the top, and is the XML valid? If so, there's a good chance that it's already EpiDoc compliant. Are all the units that you want to cite enclosed in closed, hierarchical XML elements? If so, there's a good chance it's already CTS compliant. 
+To test if the text is already CTS/EpiDoc compliant, see the pages on [Testing Data](Testing-Data) and [Tracking Data](Tracking-Data). You can also eyeball it to get a rough sense--is the [EpiDoc rng](EpiDoc-Conversions) declared at the top, and is the XML valid? If so, there's a good chance that it's already EpiDoc compliant. Are all the units that you want to cite enclosed in closed, hierarchically nested XML elements? If so, there's a good chance it's already CTS compliant. 
 
 For more on what EpiDoc compliance entails, see the page on [EpiDoc conversions](EpiDoc-Conversions).
 
