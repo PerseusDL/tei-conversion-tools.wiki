@@ -39,7 +39,7 @@ Whether you tackle the CTS or EpiDoc conversion first is up to you.
 
 #####5. Once you've taken your text as far towards CTS/EpiDoc compliance as you find possible, [track your changes](Tracking-Data), and [enter any issues](Questions-and-Decisions,-Asking-and-Reaching) for unresolved problems that _**aren't**_ already documented in the tracking files. 
 
-#####6. Commit your changes, push your changes to Github and [send PerseusDL/canonical a pull request for your changes](Github-Workflows-and-Etiquette#3-sending-a-pull-request). 
+#####6. Commit, push to Github and [send PerseusDL/canonical a pull request for your changes](Github-Workflows-and-Etiquette#3-sending-a-pull-request). 
 
 Note: Please be patient, it can take some time to make sure your text is valid and accept your pull request!
 
