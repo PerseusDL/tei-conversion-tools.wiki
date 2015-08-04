@@ -19,7 +19,7 @@ To test if the text is already CTS/EpiDoc compliant, see the pages on [Testing D
 
 For more on what EpiDoc compliance entails, see the page on [EpiDoc conversions](EpiDoc-Conversions).
 
-For an entry point into the process of CTS conversion, see the page on [CTS Compliance, Basic (and Abstract) Markup Requirements](CTS-Compliance,-Basic-(and-Abstracted)-Markup-Requirements)
+For an entry point into the process of CTS conversion, see the page on [CTS Compliance, Basic (and Abstract) Markup Requirements](CTS-Compliance,-Basic-(and-Abstracted)-Markup-Requirements).
 
 *See [an example of a CTS EpiDoc compliant Perseus text (prose).]
 (https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0003/tlg001/tlg0003.tlg001.perseus-eng6.xml)
