@@ -11,7 +11,7 @@ _If this poses for a problem for you, please see [TEI by Example](http://www.tei
 
 #####2. [Determine whether your text is under copyright](Copyright-or-No-Copyright%3F). Then, [submit an issue](Questions-and-Decisions,-Asking-and-Reaching) that describes your understanding of its current copyright status, and requests its upload as soon as possible. Once it's uploaded, proceed to step 3. 
 
-#####3. Follow the instructions listed on [Github Workflows and Etiquette](Github-Workflows-and-Etiquette) to fork and clone the repository containing your text, in order to make it available for editing on your local Desktop. Proceed to step for. 
+#####3. Follow the instructions listed on [Github Workflows and Etiquette](Github-Workflows-and-Etiquette) to fork and clone the repository containing your text, in order to make it available for editing on your local Desktop. Proceed to step 4. 
 
 #####4. Check if the text is already CTS/EpiDoc compliant, and if not, edit it to CTS/EpiDoc compliance.
 
