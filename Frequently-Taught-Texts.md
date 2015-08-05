@@ -1,4 +1,4 @@
-Emily Franzini with the Open Philology Project researched and developed a list of texts that are most frequently studied in schools in a number of countries. These texts should take priority in development efforts.
+Emily Franzini with the Open Philology Project researched and developed a list of texts that are most frequently studied in schools in a number of countries. These texts should take priority in development and migration efforts.
 
 A copy of the report is below (you may need to zoom in), and a cheatsheet to view the CTS URNs for these works is [here](https://docs.google.com/spreadsheets/d/15ecuKuGHN4pRZ9BYsH9TSTK15ZxSCWZhUMvURnQKYZ0/pubhtml): 
 
