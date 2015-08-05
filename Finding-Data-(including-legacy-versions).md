@@ -18,6 +18,10 @@ _You'll need to have a Tufts UTLN to gain access to the CVS repos with legacy da
 *  The Perseus canonical repos  
 _The Perseus canonical repos are kept in [the PerseusDL Github account](https://github.com/PerseusDL), organized by language of the original edition. For more on the canonical repos, see the next section.
 
+* [The Patrologia Graeca repo](https://github.com/OGL-PatrologiaGraecaDev)
+
+* [The Open Greek and Latin (OGL) repo](https://github.com/OpenGreekAndLatin)
+
 #Canonical repos
 
 PerseusDL/canonical was the first public GitHub repository home for the TEI XML texts of the Perseus Digital Library.
