@@ -16,7 +16,7 @@ _The atom links for particular editions or works are frequently the most helpful
 _You'll need to have a Tufts UTLN to gain access to the CVS repos with legacy data, or ask someone with access to find the file for you. If you choose to do the latter, find out the CVS file name from [The P4 to P5 Text Migration Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/pubhtml), and [enter an issue in the appropriate Git Repo](Questions-and-Decisions,-Asking-and-Reaching)._
 
 *  The Perseus canonical repos  
-_The Perseus canonical repos are kept in [the PerseusDL Github account](https://github.com/PerseusDL), organized by language of the original edition. For more on the canonical repos, see the next section.
+_The Perseus canonical repos are kept in [the PerseusDL Github account](https://github.com/PerseusDL), organized by language of the original edition. For more on the canonical repos, see the next section. Please do note that the canonical repositories are subject to change in their organization. 
 
 * [The Patrologia Graeca repo](https://github.com/OGL-PatrologiaGraecaDev)
 
