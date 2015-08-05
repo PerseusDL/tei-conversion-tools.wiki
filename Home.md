@@ -20,3 +20,19 @@ For basic background documentation or for more specific questions that aren't an
 
 [Perseids Documentation Wiki](Documentation Wiki)
 
+#Perseus Digital Libary
+
+[Perseus Digital Library Github repository](https://github.com/PerseusDL)
+
+[Perseus Catalog URIs](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/catalogdata-uris/)
+
+[Perseus Stable URIs](http://sites.tufts.edu/perseusupdates/beta-features/perseus-stable-uris/)
+
+#The Open Philology Project and Open Greek and Latin (OGL)
+
+[OGL website](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/)
+
+[OGL Github repository](https://github.com/OpenGreekAndLatin)
+
+[Patrologia Graeca Github repository](https://github.com/OGL-PatrologiaGraecaDev)
+
