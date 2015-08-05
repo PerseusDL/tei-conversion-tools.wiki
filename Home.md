@@ -20,6 +20,8 @@ For basic background documentation or for more specific questions that aren't an
 
 [Perseids Documentation Wiki](Documentation Wiki)
 
+[Perseids Landing webpage](http://sosol.perseids.org/)
+
 #Perseus Digital Libary
 
 [Perseus Digital Library Github repository](https://github.com/PerseusDL)
@@ -27,6 +29,8 @@ For basic background documentation or for more specific questions that aren't an
 [Perseus Catalog URIs](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/catalogdata-uris/)
 
 [Perseus Stable URIs](http://sites.tufts.edu/perseusupdates/beta-features/perseus-stable-uris/)
+
+[Perseus Project webpage](http://www.perseus.tufts.edu/hopper/#)
 
 #The Open Philology Project and Open Greek and Latin (OGL)
 
