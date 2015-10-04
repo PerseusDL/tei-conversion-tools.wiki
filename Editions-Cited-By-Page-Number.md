@@ -1,3 +1,46 @@
+# Proposal for adding logical breaks to works with page-based canonical citation schemes
+
+## In CAG and the Catena, use the P tags to initiate DIVs
+
+There are enough P tags already in place in CAG and the Catena files so that, on average, there are between c. 30 and 300 words in each chunk in a P tag.
+
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_01.xml	words [475443] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4337] words-per-para [109]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_1.xml	words [229576] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1180] words-per-para [194]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_2.xml	words [415791] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4819] words-per-para [86]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_3.xml	words [136485] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2188] words-per-para [62]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_03_1.xml	words [122724] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1890] words-per-para [64]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_03_2.xml	words [133302] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1874] words-per-para [71]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_04_1.xml	words [119802] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2398] words-per-para [49]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_04_2.xml	words [473973] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [7629] words-per-para [62]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_05_1-3.xml	words [285800] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [3877] words-per-para [73]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_05_4-6.xml	words [153272] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [637] words-per-para [240]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_06_1-2.xml	words [350224] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [5213] words-per-para [67]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_07.xml	words [408526] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2735] words-per-para [149]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_08.xml	words [323179] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4801] words-per-para [67]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_09.xml	words [308634] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [952] words-per-para [324]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_10.xml	words [352462] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [5262] words-per-para [66]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_11.xml	words [177331] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2223] words-per-para [79]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_12_1-2.xml	words [250759] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [5005] words-per-para [50]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_13_1-2.xml	words [384328] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [3933] words-per-para [97]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_13_3.xml	words [329248] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [5537] words-per-para [59]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_14_1.xml	words [388073] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [7048] words-per-para [55]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_15.xml	words [336761] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4706] words-per-para [71]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_16-17.xml	words [513142] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [6493] words-per-para [79]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_18_1-2.xml	words [324001] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4771] words-per-para [67]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_19.xml	words [256387] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [3647] words-per-para [70]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_20.xml	words [314870] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [3332] words-per-para [94]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_21_1.xml	words [229851] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4528] words-per-para [50]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_22_1.xml	words [229856] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4529] words-per-para [50]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_23.xml	words [288266] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [3174] words-per-para [90]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_1.xml	words [163159] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2179] words-per-para [74]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_2.xml	words [142119] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2520] words-per-para [56]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_3.xml	words [138612] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4042] words-per-para [34]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_4.xml	words [172301] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1544] words-per-para [111]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_5.xml	words [147923] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2562] words-per-para [57]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_6.xml	words [125672] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1982] words-per-para [63]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_7.xml	words [190537] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1980] words-per-para [96]
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_8.xml	words [194167] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4266] words-per-para [45]
+# Previous Discussion
 This is an open question. 
 
 The following exchange between Dr. Thomas Koentges, a researcher at the University of Leipzig, and Bridget Almas, lead developer, might be helpful when deciding how to handle these texts:
