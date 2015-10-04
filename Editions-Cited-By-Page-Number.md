@@ -5,8 +5,11 @@
 There are enough P tags already in place in CAG and the Catena files so that, on average, there are between c. 30 and 300 words in each chunk in a P tag.
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_01.xml	words [475443] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4337] words-per-para [109]
+
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_1.xml	words [229576] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1180] words-per-para [194]
+
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_2.xml	words [415791] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4819] words-per-para [86]
+
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_3.xml	words [136485] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2188] words-per-para [62]
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_03_1.xml	words [122724] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1890] words-per-para [64]
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_03_2.xml	words [133302] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1874] words-per-para [71]
