@@ -1,8 +1,49 @@
 # Proposal for adding logical breaks to works with page-based canonical citation schemes
 
+## In Plato, use the SP tags to initiate DIVs where these exist in sufficient number.
+
+Where SP tags enclose more than some set amount of text (1000 words? 500 words? ??), we could break the SP into chunks, restarting the SP.
+
+plat.tet1_gk.xml	words [41422] sp tags [361] words-per-sp tag [114] milestoneparas [669] words-per-para-milestone [61] paras [362] words-per-para [114]
+
+plat.tet2_gk.xml	words [79480] sp tags [3846] words-per-sp tag [20] milestoneparas [0] words-per-para-milestone [0] paras [3846] words-per-para [20]
+
+plat.tet3_gk.xml	words [69594] sp tags [2547] words-per-sp tag [27] milestoneparas [442] words-per-para-milestone [157] paras [2547] words-per-para [27]
+
+plat.tet45_gk.xml	words [47989] sp tags [1934] words-per-sp tag [24] milestoneparas [594] words-per-para-milestone [80] paras [1934] words-per-para [24]
+
+plat.tet6_gk.xml	words [68799] sp tags [2403] words-per-sp tag [28] milestoneparas [344] words-per-para-milestone [199] paras [2403] words-per-para [28]
+
+plat.tet789_gk.xml	words [62730] sp tags [1059] words-per-sp tag [59] milestoneparas [0] words-per-para-milestone [0] paras [1060] words-per-para [59]
+
+plat.crito_gk.xml	words [4457] sp tags [95] words-per-sp tag [46] milestoneparas [4] words-per-para-milestone [1114] paras [95] words-per-para [46]
+
+plat.euthyph_gk.xml	words [5593] sp tags [232] words-per-sp tag [24] milestoneparas [0] words-per-para-milestone [0] paras [232] words-per-para [24]
+
+
+## Where there are no, or very few, SP tags, use the MILESTONE-Paragraphs to divide the text. 
+
+We have preserved in our XML paragraph breaks from the original edition. These are not the rigid paragraph breaks that we get from TEI XML (e.g., we add a P tag within every SP). There are enough of these to provide reasonable chunking.
+
+plat.apol_gk.xml	words [8958] sp tags [0] words-per-sp tag [0] milestoneparas [73] words-per-para-milestone [122] paras [1] words-per-para [8958]
+
+plat.l_gk.xml	words [17304] sp tags [0] words-per-sp tag [0] milestoneparas [57] words-per-para-milestone [303] paras [13] words-per-para [1331]
+
+plat.rep_gk.xml	words [89826] sp tags [1] words-per-sp tag [89826] milestoneparas [4234] words-per-para-milestone [21] paras [11] words-per-para [8166]
+
+plat.sym_gk.xml	words [17737] sp tags [5] words-per-sp tag [3547] milestoneparas [236] words-per-para-milestone [75] paras [5] words-per-para [3547]
+
+plat.laws_gk.xml	words [106375] sp tags [1809] words-per-sp tag [58] milestoneparas [126] words-per-para-milestone [844] paras [1809] words-per-para [58]
+
+
+
+
+
+
 ## In CAG and the Catena, use the P tags to initiate DIVs
 
 There are enough P tags already in place in CAG and the Catena files so that, on average, there are between c. 30 and 300 words in each chunk in a P tag.
+
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_09.xml	words [308634] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [952] words-per-para [**324**]
 
