@@ -1,5 +1,9 @@
 # Proposal for adding logical breaks to works with page-based canonical citation schemes
 
+When users ask for a Stephanus page/section, a Bekker page/column/line etc., we return the chunk of text that contains that chunk. In practice, that is fine because the page/section references are very soft -- the line numbers associated with Bekker pages often reflect the line breaks in a later edition (e.g., the OCT).
+
+How hard is it for us to catch queries such as "Aristotle 344b14", convert it to "334b10" or "334b15" and then call up the full chunk of which this is a part?
+
 ## In Plato, use the SP tags to initiate DIVs where these exist in sufficient number.
 
 Where SP tags enclose more than some set amount of text (1000 words? 500 words? ??), we could break the SP into chunks, restarting the SP.
