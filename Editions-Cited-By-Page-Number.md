@@ -4,6 +4,11 @@
 
 There are enough P tags already in place in CAG and the Catena files so that, on average, there are between c. 30 and 300 words in each chunk in a P tag.
 
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_09.xml	words [308634] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [952] words-per-para [**324**]
+
+/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_3.xml	words [138612] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4042] words-per-para [**34**]
+
+
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_01.xml	words [475443] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4337] words-per-para [109]
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_02_1.xml	words [229576] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1180] words-per-para [194]
@@ -30,7 +35,6 @@ There are enough P tags already in place in CAG and the Catena files so that, on
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_08.xml	words [323179] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4801] words-per-para [67]
 
-/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_09.xml	words [308634] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [952] words-per-para [**324**]
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/cag_10.xml	words [352462] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [5262] words-per-para [66]
 
@@ -64,7 +68,6 @@ There are enough P tags already in place in CAG and the Catena files so that, on
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_2.xml	words [142119] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [2520] words-per-para [56]
 
-/Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_3.xml	words [138612] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [4042] words-per-para [34]
 
 /Users/gcrane2/Dropbox (Perseus DL)/DDD 2014/Greek-justwork/catena_4.xml	words [172301] sp tags [0] words-per-sp tag [0] milestoneparas [0] words-per-para-milestone [0] paras [1544] words-per-para [111]
 
