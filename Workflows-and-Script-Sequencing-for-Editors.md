@@ -1,6 +1,8 @@
 ###Note: these steps assume a basic understanding TEI XML and how to edit it. 
 _If this poses for a problem for you, please see [TEI by Example](http://www.teibyexample.org/), [the TEI Guidelines](http://www.tei-c.org/Guidelines/), and download a trial version of the [Oxygen XML Editor](http://www.oxygenxml.com/) to try to figure it out._
 
+See Also [Workflow Diagram](http://www.gliffy.com/go/publish/9291437)
+
 #####0. Please set up a Github account. Please see [Github Workflows and Etiquette](Github-Workflows-and-Etiquette) for more on what this means and how to go about it. 
 
 #####1. Want to work with a Perseus text? 
@@ -52,3 +54,7 @@ Note: Please be patient, it can take some time to make sure your text is valid a
 #####10. Feel free to [independently test your text in the Perseus CTS environment](Testing-Data#testing-in-a-cts-environment). 
 
 #####11. Thanks for contributing! 
+
+### Workflow Diagram
+
+![](http://www.gliffy.com/go/publish/image/9291437/L.png)
