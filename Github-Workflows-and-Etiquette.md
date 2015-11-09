@@ -1,18 +1,21 @@
 #If you have more knowledge of Git (the short version):
 
--Enter an issue in the repo for the problem you're about to address.  
--Fork the repo.  
--Create a new branch (if you believe it's warranted, or just work on the master branch).  
--Fix your problem
+- Enter an issue in the repo for the problem you're about to address.  
+- Fork the repo.  
+- Create a new branch (if you believe it's warranted, or just work on the master branch).  
+- Fix your problem
   - N.B. significant changes may indicate the need for a new CTS URN. Exactly when a new URN is required is ultimately the decision of the Perseus editorial board and if you are unsure [please check first](Questions-and-Decisions,-Asking-and-Reaching). Update from P4 to P5/Epidoc/CTS *does* require a new URN. 
   - If your change warrants a new URN:
     1. [reserve the new URN in the Catalog and update the tracking file](Assigning-and-Updating-URNs)!   
     2. change the filename to [reflect a new URN](Assigning-and-Updating-URNs) 
 
--Commit, referencing the issue you just addressed.  
--Send a pull request for the commit that fixed the problem, again referencing the issue.  
--Once it's been accepted, close the issue with reference to the commit.   
--Keep checking your 'participating' notifications for future communication. 
+- Commit, referencing the issue you just addressed. Limit commit to a minimal set of files. Use the identifier of the textgroup, the work or the version if relevant at the start of the commit message : 
+  - `(1294) Updated Textgroup informations` For Martial
+  - `(1294.001) Added \_\_cts\_\_.xml` for De Spectaculis
+  - `(1294.001.lat2) Updated to Epidoc` for the version
+- Send a pull request for the commit that fixed the problem, again referencing the issue.  
+- Once it's been accepted, close the issue with reference to the commit.   
+- Keep checking your 'participating' notifications for future communication. 
 
 #If you have little to no knowledge of Git (the long version):
 
