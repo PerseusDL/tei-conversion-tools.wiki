@@ -5,6 +5,7 @@ The overview of changes to be made to Perseus P4 documents to make the EpiDoc-ba
 #What if a mapping is missing for a TEI tag?
 If you encounter a TEI tag in the P4 texts that is missing from the EpiDoc schema and which you think needs to be there in order to accurately represent manuscripts in EpiDoc, please do the following:
 * work around the issue as best as you can in your text
+* enter an issue in the github tracker for the general PerseusDL/canonical issue tracker, describing the problem and assigning the label epidoc_enhancement
 * enter an issue in the github tracker for the text repository (e.g. canonical-greekLit, canonical-latinLit) indicating what text it was, what you did,  and that this needs to be revisited in the future when the epidoc schema is updated for full manuscript support. Assign the issue the label 'epidoc enhancement'
 
 #Current Workflow
