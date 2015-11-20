@@ -14,5 +14,5 @@ Here are the things that need to be tweaked
 
 2. The transform currently looks for milestones in any of the following elements: div, div1, div2.  For files which have milestones outside divs (i.e. directly under the body tag) these will be missed, unless you add body to the list starting elements matched on in the transform.  Similarly, if the file has milestones inside p tags, these will also be missed unless you add p to the list of starting elements matched in the transform.  Generally for the latter case it's better to change p tags to `<milestone unit="para"/>` before doing the transform, because it will likely fail otherwise.  This requires some thought though if the paragraphs are meant to be a level in the citation scheme.
 
-
+A [new, simpler version](https://github.com/PerseusDL/tei-conversion-tools/blob/master/xslt/milestone_to_div_new_version.xsl) of the this transform might work better for some texts.  This version was derived from the examples on the [TEI Wiki](http://wiki.tei-c.org/index.php/MilestoneXSLT) 
 
