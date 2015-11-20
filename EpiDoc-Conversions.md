@@ -30,8 +30,6 @@ In addition, here are some of the scripts currently used when to converting a le
 
 * [currentTransforms.txt](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/currentTransforms.txt) is essentially just a machine-actionable version of [the P4 to P5 spreadsheet](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/pubhtml), and is required for [epidocConversions.scala](https://github.com/PerseusDL/tei-conversion-tools/blob/master/scala/epidocConversions.scala) to run. It could also be used to build a new, more streamlined workflow.
 
-* [TEI Wiki Milestones-to-Divs examples](http://wiki.tei-c.org/index.php/MilestoneXSLT)
-
 As of right now, the above scripts are used as an aid to a fundamentally manual process. All files are checked and manually corrected, so any problems resulting from the scripts above shouldn't appear too often at scale. One exception to this is the stripping of the Perseus DTD, as this problem may also appear in files that were split from larger files. See [Invalid XML or Incomplete (?) Data](Invalid-XML-or-Incomplete-(%3F)-Data) for more on scripting-workflow-based problems that may appear at a wider scale. 
 
 #Future Needs
