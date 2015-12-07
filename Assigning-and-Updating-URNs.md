@@ -4,13 +4,7 @@ Significant changes may indicate the need for a new CTS URN. Exactly when a new 
   - If your change warrants a new URN:
     1. reserve the new URN in the Catalog and update the tracking   
     2. change the filename to reflect a new URN.
-    3. Add MODS file for new URN to catalog_pending:
-        1. Find the MODS file for the original version in the https://github.com/PerseusDL/catalog_data repository (these are kept in a directory structure organized by textgroup and work so they should be easy to find)
-        1. copy this file, named according to the __new__ version into the directory for the author in the https://github.com/PerseusDL/catalog_pending directory, it for the new version (naming convention is  textgroup.work.version.mods.xml e.g. tlg0008.tlg001.perseus-grc2.mods.xml)
-        1. change the `mods:identifier` element with the old URN into a `mods:relatedItem @type='precedingVersion'` element  e.g  change  ``` <mods:identifier type="ctsurn">urn:cts:greekLit:tlg0008.tlg001.perseus-grc1</mods:identifier>``` into ```<relatedItem type="precedingVersion" otherTypeURI="tlg0008.tlg001.perseus-grc1"/>```
-        1. add a new `mods:identifier @type="ctsurn"` element for the new urn.  E.g.
-```<mods:identifier type="ctsurn">urn:cts:greekLit:tlg0008.tlg001.perseus-grc2</mods:identifier>```
-        1. commit and push the new file to the catalog_pending repository      
+    3. Add MODS file for new URN to catalog_pending
 
 See below for more information on these steps. 
 
@@ -21,6 +15,14 @@ The current policy when updating a text to CTS/EpiDoc compliance is to make thos
 After completing edits, reserve a new URN for the edition using [the form designed for the Perseus Catalog](http://catalog.perseus.org/cite-collections/forms). 
 
 Rename the file being worked on using the new URN that you've reserved, and insure that any internal references in the file to the URN have been updated, [particularly any n attributes referring to the URN](https://github.com/PerseusDL/tei-conversion-tools/blob/master/xslt/batch-add-urn-n-attribute.xsl).
+
+Add MODS file for new URN to catalog_pending:
+  1. Find the MODS file for the original version in the https://github.com/PerseusDL/catalog_data repository (these are kept in a directory structure organized by textgroup and work so they should be easy to find)
+  1. copy this file, named according to the __new__ version into the directory for the author in the https://github.com/PerseusDL/catalog_pending directory, it for the new version (naming convention is  textgroup.work.version.mods.xml e.g. tlg0008.tlg001.perseus-grc2.mods.xml)
+  1. change the `mods:identifier` element with the old URN into a `mods:relatedItem @type='precedingVersion'` element  e.g  change  ``` <mods:identifier type="ctsurn">urn:cts:greekLit:tlg0008.tlg001.perseus-grc1</mods:identifier>``` into ```<relatedItem type="precedingVersion" otherTypeURI="tlg0008.tlg001.perseus-grc1"/>```
+  1. add a new `mods:identifier @type="ctsurn"` element for the new urn.  E.g.
+```<mods:identifier type="ctsurn">urn:cts:greekLit:tlg0008.tlg001.perseus-grc2</mods:identifier>```
+  1. commit and push the new file to the catalog_pending repository      
 
 [Update the tracking file](Tracking-Data).
 
