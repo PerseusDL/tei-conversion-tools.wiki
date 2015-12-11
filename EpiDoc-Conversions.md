@@ -11,9 +11,14 @@ If you encounter a TEI tag in the P4 texts that is missing from the EpiDoc schem
 #Current Workflow
 There is not yet one streamlined workflow for a Perseus P4 to EpiDoc conversion. A prerequisite for creating one will definitely require finalizing the list changes to be made. However, if you are working manually, opening [Oxygen XML editor](http://www.oxygenxml.com/) and making sure the top of the file looks like this:
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">`
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.19/tei-epidoc.rng"
+schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+```
 
 ...will allow Oxygen to provide editorial clues about changes that need to be made. 
 
