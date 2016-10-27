@@ -16,6 +16,12 @@ Most of the files currently in the canonical repos have been converted from Gree
 
 * [tei.transformer.lang_grc.jar](https://github.com/PerseusDL/tei-conversion-tools/blob/master/jar/tei.transformer.lang_grc.jar), which is meant for those texts that are mainly in a language other than Ancient Greek, but still have Ancient Greek in notes and other elements, encoded as `xml:lang="grc`, `lang="greek"`, etc. 
 
+NB for those unfamiliar with how these files work, `java -jar` invokes the transform, so:
+
+`java -jar /your/path/to/file/tei-conversion-tools/jar/tei.transformer.lang_grc.jar /your/path/to/file//canonical-greekLit/data/tlg0525/tlg0525.tlg001.perseus-eng2.xml`
+
+this results in file with "unicode" added to the name.
+
 #Problems
 
 There are problems that arise from some of these scripts, some caused by the scripts, and others by discrepancies in the original encoding. These problems are why not all of the text has been converted to UTF-8. These problems most commonly manifest as:
@@ -99,6 +105,5 @@ To recap, these might be the priorities:
  2) Try to see if most parenthesis error can be solved.
 
 3) Later, see if something can be made to distinguish between apostrophe and smooth  breathing (was the confusion due to the fact that they are in Betacode encoded in the same way, i.e., as ")"   ?)"      
-
 
 
