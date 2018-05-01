@@ -14,10 +14,11 @@ The program will auto fill Destination Path and Name, so verify that those are w
 ![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki03.tiff) 
 
 4. Once the clone is complete, Sourcetree will look something like this:
-![](https://github.com/PerseusDL/tei-conversion-tools/blob/masterimages/stwiki04.tiff)
+![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki04.tiff)
+
 If you check the Settings (upper right corner of window), you may verify that you are pointing to a remote repo:
 Settings -> Remotes
-![](https://github.com/PerseusDL/tei-conversion-tools/blob/masterimages/stwiki05.tiff) 
+![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki05.tiff) 
 
 5. To work on a file, you will want to create a branch. In this example, let's fix a typographical error. So I create a branch named, "typo-fixes". 
 My sample typo is the word θένα in Euripides, Iphigenia in Aulis 427. (This should read θέαν). I open the work in question (tlg0006.tlg018.perseus-grcX) and make the edit in a text editing application.  
