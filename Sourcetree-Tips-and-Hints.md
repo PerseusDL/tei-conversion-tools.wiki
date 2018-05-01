@@ -12,7 +12,6 @@ Enter your GitHub user name and email address and choose Host: GitHub, Auth Type
 
 The program will auto fill Destination Path and Name, so verify that those are what you want. In our example, we have created a Development directory in the user folder.
 <img src="https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki03.tiff" width="50%" height="50%">
-![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki03.tiff){:height="50%" width="50%"} 
 
 4. Once the clone is complete, Sourcetree will look something like this:
 ![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki04.tiff)
