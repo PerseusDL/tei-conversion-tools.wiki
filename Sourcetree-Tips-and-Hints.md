@@ -8,7 +8,8 @@ Here are some setup tips and hints.
 
 Enter your GitHub user name and email address and choose Host: GitHub, Auth Type: Basic, Protocol: HTTPS
 3. Choose File -> New -> Clone from URL and use the source URL found on the repo page. 
-![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki02.tiff)
+![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki02.tiff) 
+
 The program will auto fill Destination Path and Name, so verify that those are what you want. In our example, we have created a Development directory in the user folder.
 ![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki03.tiff) 
 
