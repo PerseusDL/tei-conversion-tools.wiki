@@ -17,7 +17,7 @@ Here are some setup tips and hints.
 4. Once the clone is complete, Sourcetree will look something like this:
 ![](https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki04.tiff)
 
-If you check the Settings (upper right corner of window), you may verify that you are pointing to a remote repo:
+     If you check the Settings (upper right corner of window), you may verify that you are pointing to a remote repo:
 Settings -> Remotes
 
 <img src="https://github.com/PerseusDL/tei-conversion-tools/blob/master/images/stwiki05.tiff" width="50%" height="50%">
