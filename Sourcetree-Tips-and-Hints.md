@@ -18,5 +18,15 @@ Settings -> Remotes
 My sample typo is the word θένα in Euripides, Iphigenia in Aulis 427. (This should read θέαν). I open the work in question (tlg0006.tlg018.perseus-grcX) and make the edit in a text editing application. 
 6. Now in Sourcetree, the File status on the left hand side bar has a "1" next to it, reflecting the edits I just made. Click on File status to see this window:
 ![](/images/stwiki07.tiff)
-Because this is one small change, Sourcetree shows us the before and after of the edits. Now we can commit the change.
-
+Because this is one small change, Sourcetree shows us the before and after of the edits. Now we can commit the change. Sourcetree will ask you the details you want to associate with your commit. In this case, I use my existing GitHub handle and address.
+Note: I have created an issue for this typo, following the best practice recommended here: https://github.com/PerseusDL/canonical-greekLit/wiki/Submit-a-correction-using-GitHub-pull-requests
+We want to note the branch, and file name(s) whenever possible, summarize the edit, and refer to the issue number in our commit message, for example:
+> (typo-fixes) tlg0006.tlg018.perseus-grc1.xml typo on line 427 #488
+Check the box that reads "Push changes immediately..." and click Commit.
+![](/images/stwiki08.tiff)
+7. When you return to the History screen, the commit will be visible.
+![](/images/stwiki09.tiff)
+You will also see it noted on the repo page:
+![](/images/stwiki10.tiff)
+and if you click the "Compare and Pull Request" button, you will see a screen like this:
+![](/images/stwiki11.tiff)
