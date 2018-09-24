@@ -30,6 +30,12 @@ There are problems that arise from some of these scripts, some caused by the scr
 
 2) Errors in the parentheses. 
 
+**Update (2018)**
+
+Discovered issue with combined diacriticals (illustrated by changing P4 display settings):
+a)/|smatos was converted to ᾁσματος
+
+
 An approach to solving them must include: 
 
 1) an attempt to correct underlying betacode. 
@@ -105,5 +111,4 @@ To recap, these might be the priorities:
  2) Try to see if most parenthesis error can be solved.
 
 3) Later, see if something can be made to distinguish between apostrophe and smooth  breathing (was the confusion due to the fact that they are in Betacode encoded in the same way, i.e., as ")"   ?)"      
-
 
