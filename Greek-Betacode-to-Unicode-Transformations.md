@@ -1,4 +1,4 @@
-#Background
+## Background
 
 Ancient Greek betacode is a way of representing polytonic Greek in the Roman alphabet. For example, see this graphic from the Perseus site:
 
@@ -6,7 +6,7 @@ Ancient Greek betacode is a way of representing polytonic Greek in the Roman alp
 
 However, we are now working to convert all data in the Perseus Digital Library text that's still in betacode to UTF-8. This process is not unproblematic. 
 
-#Scripts
+## Scripts
 
 Most of the files currently in the canonical repos have been converted from Greek betacode to UTF-8 with one of the following scripts:
 
@@ -27,7 +27,9 @@ this results in file with "unicode" added to the name.
 Discovered previously undocumented issue with combined diacriticals (illustrated by changing P4 display settings):
 a)/|smatos was converted to ᾁσματος
 
-#Problems
+Similar issue with δ̓ instead of δ᾽
+
+## Problems
 
 There are problems that arise from some of these scripts, some caused by the scripts, and others by discrepancies in the original encoding. These problems are why not all of the text has been converted to UTF-8. These problems most commonly manifest as:
 
