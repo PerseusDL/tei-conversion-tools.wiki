@@ -1,5 +1,9 @@
 Note: as of the date of this edit, `@rend="merge"` is the preferred means of handling `<q>` or `<quote>` that span containers.
 
+The first `<q>` or `<quote>` has no `@rend="merge"` attribute, but all subsequent ones should. 
+
+This also applies when using the `<said>` tag.
+
 
 ***
 (Older information)
