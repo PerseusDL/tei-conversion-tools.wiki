@@ -18,7 +18,7 @@ Most of the files currently in the canonical repos have been converted from Gree
 
 NB for those unfamiliar with how these files work, `java -jar` invokes the transform, so:
 
-`java -jar /your/path/to/file/tei-conversion-tools/jar/tei.transformer.lang_grc.jar /your/path/to/file//canonical-greekLit/data/tlg0525/tlg0525.tlg001.perseus-eng2.xml`
+`java -jar /your/path/to/file/tei-conversion-tools/jar/tei.transformer.lang_grc.jar /your/path/to/file//canonical-greekLit/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml`
 
 this results in file with "unicode" added to the name.
 
