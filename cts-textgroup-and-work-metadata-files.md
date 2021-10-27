@@ -68,7 +68,7 @@ The short author name is meant to assist the reader; it is not intended to be th
 
 The print edition title. Some book titles can be quite long. Include only the information necessary for the reader to quickly cross reference the edition in question. Multiple subtitles are not desirable. Not all editions will have a volume, but this should be noted in the case of a multivolume source. Arabic numerals are used instead of Roman numerals. ("Vol. 8" vs. "Vol. VIII"). The print edition title should be followed by a period. If a volume is noted, then the title will be followed by a comma and the volume information should end with a period.
 
-The editor or translator's name, should be presented last name, first name and follow the information in [WorldCat](https://www.worldcat.org). In general, full names, when known, are used in place of initials to avoid confusion. The role will be either _editor_ or _translator_, all lowercase letters. Follow the punctuation in the presentation: LASTNAME, FIRSTNAME, role. Role will be followed by a period.
+The editor or translator's name, should be presented last name, first name and follow the information in [WorldCat](https://www.worldcat.org). In general, full names, when known, are used in place of initials to avoid confusion. The role will be either _editor_ or _translator_, all lowercase letters. Follow the punctuation in the presentation: Last_name, First_name, role. Role will be followed by a period.
 
 Publication information follows a print bibliography with City: Publisher, Year.
 
