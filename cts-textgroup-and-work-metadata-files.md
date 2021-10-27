@@ -1,4 +1,4 @@
-### Where do the metadata files go?
+### File placement
 Following the Perseus CTS publication guidelines for metadata files documented and developed at [Capitains](http://capitains.org/pages/guidelines#metadata-files), each directory must have both a valid **cts textgroup file** and a valid **cts work file**.
 
 The files are identically named as `__cts__.xml` (__ = two underbars), but each are nested in different, appropriate locations. 
