@@ -54,7 +54,7 @@ In this example, the _Greek edition_ of the work has the following `label` and `
 
        <ti:label xml:lang="grc">Περὶ τοῦ ἀκούειν.</ti:label>
        <ti:description xml:lang="mul">Plutarch. Plutarchi Chaeronensis Moralia, Vol I. Vernardakēs, Grēgorios N., editor.  
-            Leipzig: Teubner. 1888.</ti:description>
+            Leipzig: Teubner, 1888.</ti:description>
 
 The `label` is the Greek title as it appears in print, with the appropriate language attribute.
 
