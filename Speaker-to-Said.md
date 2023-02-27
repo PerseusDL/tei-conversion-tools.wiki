@@ -1,3 +1,7 @@
+Deprecated. `<speaker><sp></sp></speaker>` is preferred.
+
+***
+
 Some texts have speeches marked up using the `<speaker><sp></sp></speaker>` structure where the contents of speeches cross the citation hierarchy. 
 
 In these cases the approach we have been taking has been to remove the `<speaker><sp></sp></speaker>` and wrap the child '<p/>` or '<l/>' tags with '<said/>` tags which identify the speaker of the line in the `@who` attibute using the `xml:id` of the speaker from the `<castList/>` element in the header for the text.
