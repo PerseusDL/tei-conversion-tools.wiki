@@ -1,7 +1,7 @@
 The current convention for split or missing drama line numbering:
 
 ### Split Lines
-Start with base line number and supplement with **b, c, etc.**:
+Start with base line number and supplement with **b, c,** etc.; **always indicate the line part** to distinguish split lines from missing lines:
 
 `<sp><speaker>Θησεύς</speaker>`
 
