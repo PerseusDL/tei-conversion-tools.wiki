@@ -4,7 +4,8 @@ For basic background documentation or for more specific questions that aren't an
 
 # Canonical Text Services
 
-[A Gentle Introduction to CTS and CITE URNs](http://www.homermultitext.org/hmt-doc/guides/urn-gentle-intro.html)
+[A Gentle Introduction to CTS and CITE URNs](http://www.homermultitext.org/hmt-doc/guides/urn-gentle-intro.html) (link inoperable 05/2023:
+[Archived version](https://web.archive.org/web/20210620100626/https://www.homermultitext.org/hmt-doc/guides/urn-gentle-intro.html))
 
 [CTS protocol version 5.0.rc.1 specs](http://www.homermultitext.org/hmt-docs/specifications/cts/specification.html)
 
