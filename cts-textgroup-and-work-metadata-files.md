@@ -18,16 +18,48 @@ and the work cts metadata file is here:
      myworkingrepo/data/tlg0007/tlg069/__cts__.xml
 
 ### Content of the metadata files
-The structure of these files follow the guidelines linked above, but may be unclear how much or how little data should be included in the content of these files.
+The structure of these files follow the guidelines linked above with some modifications. It may be unclear how much or how little data should be included in the content of these files.
+
+### Sample metadata:
+**Author/Textgroup**
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<ti:textgroup xmlns:ti="http://chs.harvard.edu/xmlns/cts" projid="greekLit:tlg0007" urn="urn:cts:greekLit:tlg0007">
+   <ti:groupname xml:lang="eng">Plutarch</ti:groupname>    
+</ti:textgroup>
+
+```
+
+**Work**
+```  
+<?xml version="1.0" encoding="UTF-8"?>
+<ti:work xmlns:ti="http://chs.harvard.edu/xmlns/cts" groupUrn="urn:cts:greekLit:tlg0007" projid="greekLit:tlg069" urn="urn:cts:greekLit:tlg0007.tlg069" xml:lang="grc">
+<ti:title xml:lang="lat">De recta ratione audiendi</ti:title>
+
+<ti:translation urn="urn:cts:greekLit:tlg0007.tlg069.perseus-eng3" workUrn="urn:cts:greekLit:tlg0007.tlg069" xml:lang="eng">
+    <ti:label xml:lang="eng">On Listening to Lectures</ti:label>
+    <ti:description xml:lang="mul">Plutarch. Moralia, Vol. I. Babbitt, Frank Cole, translator. Cambridge, MA: Harvard University Press. London: William Heinemann Ltd., 1927 (printing).</ti:description>
+</ti:translation>
+
+<ti:translation urn="urn:cts:greekLit:tlg0007.tlg069.perseus-eng4" workUrn="urn:cts:greekLit:tlg0007.tlg069" xml:lang="eng">
+    <ti:label xml:lang="eng">Of Hearing</ti:label>
+    <ti:description xml:lang="eng">Plutarch. Plutarch's Morals, Vol. I. Goodwin, William W., editor; Hoy, Thomas, translator. Boston: Little, Brown, and Company, 1874.</ti:description>
+</ti:translation>
+
+<ti:edition urn="urn:cts:greekLit:tlg0007.tlg069.perseus-grc2" workUrn="urn:cts:greekLit:tlg0007.tlg069" xml:lang="grc">
+    <ti:label xml:lang="grc">Περὶ τοῦ ἀκούειν.</ti:label>
+    <ti:description xml:lang="mul">Plutarch. Plutarchi Chaeronensis Moralia, Vol I. Vernardakēs, Grēgorios N., editor.  Leipzig: Teubner, 1888.</ti:description>
+</ti:edition>
+</ti:work>
+
+```
 
 #### Author/Textgroup Metadata
 A standard canonical name is preferred. This is typically informed by the Perseus Catalog records or derivative pick lists and/or other canonical sources. Metadata files should be as succinct as practical and only include additional information where needed to alleviate any confusion. As these files inform the software presentation, brevity and clarity are key.
 
 Alternate names, transliterations, languages, various epithets, and dates are not recorded here, as it is expected that the Catalog will supplement this information, either via links or other tools. Any questions about the preferred name should be referred to librarians or editors for the appropriate collection(s).
 
-In this example, Plutarch is the author:
-
-     <ti:groupname xml:lang="eng">Plutarch</ti:groupname>
+In this example, Euclid is the author: `<ti:groupname xml:lang="eng">Plutarch</ti:groupname>`
 
 The full author/textgroup metadata in this example may be found [here](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/__cts__.xml).
 
@@ -40,11 +72,13 @@ Current practice is to include only **one top level `title`** in the work metada
 
 Take care to note the language of the title, if it is not in English.
 
-In the example urn:cts:greekLit:tlg0007.tlg069, the canonical title as [catalogued](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0007.tlg069) is:
+In the example above, the canonical title as [catalogued](https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg0007.tlg069) is:
 
-     <ti:title xml:lang="lat">De recta ratione audiendi</ti:title>
+     `<ti:title xml:lang="lat">De recta ratione audiendi</ti:title>`
 
 As of this writing, the Perseus Greek collection contains one primary language _edition_ and two _translations_ of this work. For each of these, the metadata file will have a **`label`** and a **`description`**. 
+
+Note that each `ti:translation` or `ti:edition` should have an `xml:lang` attribute. This informs the table of contents display in the reading environment _and if this is omitted,_ the language will default to the language declared in the `ti:work` tag.
 
 For the edition or translation `label`, current practice is to use the work title as it appears in print. So the `label` is functionally equivalent to the title, but reflects the print editor or translator's preference.
 
