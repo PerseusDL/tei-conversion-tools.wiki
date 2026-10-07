@@ -1,3 +1,25 @@
+## Table of Contents
+
+- [TEI Header Review Checklist](#tei-header-review-checklist)
+  - [Schema and Root Element](#schema-and-root-element)
+  - [Title, Authorship, and Credits](#title-authorship-and-credits)
+  - [Publication and Licensing](#publication-and-licensing)
+  - [Source Bibliography](#source-bibliography)
+  - [Editorial Practice and Citation Structure](#editorial-practice-and-citation-structure)
+  - [Languages and Revision History](#languages-and-revision-history)
+  - [Final Checks](#final-checks)
+- [TEI Body Conversion Checklist](#tei-body-conversion-checklist)
+  - [Language and Version Identification](#language-and-version-identification)
+  - [Divisions and Citation Structure](#divisions-and-citation-structure)
+  - [Milestones](#milestones)
+  - [Headings and Paragraphs](#headings-and-paragraphs)
+  - [Quotations and Apostrophes](#quotations-and-apostrophes)
+  - [Numbers and Roman Numerals](#numbers-and-roman-numerals)
+  - [Notes and Dates](#notes-and-dates)
+  - [Characters and Stray Marks](#characters-and-stray-marks)
+  - [Source Fidelity and Critical Markup](#source-fidelity-and-critical-markup)
+  - [Validation](#validation)
+
 ## TEI Header Review Checklist
 
 ### Schema and Root Element
@@ -40,3 +62,115 @@
 ### Final Checks
 
 - [ ] **XML and formatting:** Check well-formedness, element and attribute spelling, nesting, indentation, and unintended whitespace changes.
+
+
+## TEI Body Conversion Checklist
+
+### Language and Version Identification
+
+- [ ] **Language:** Check the text’s language identifier and tag passages in other languages.
+  - Main text: `<text xml:lang="eng">`
+  - Greek passage: `<foreign xml:lang="grc">...</foreign>`
+
+- [ ] **Greek encoding:** Convert remaining Ancient Greek Beta Code to Unicode, including in notes and quotations.
+
+- [ ] **Version identification:** Check that the body’s citation base and wrapper URN agree with the filename and header.
+  - `<body xml:base="urn:cts:latinLit:phi1351.phi001.perseus-lat2">`
+
+### Divisions and Citation Structure
+
+- [ ] **Edition or translation wrapper:** Check the wrapper type, language, and CTS URN.
+  - Edition: `<div type="edition" xml:lang="lat" n="urn:cts:latinLit:phi1351.phi001.perseus-lat2">`
+  - Translation: `<div type="translation" xml:lang="eng" n="urn:cts:latinLit:phi1351.phi001.perseus-eng3">`
+
+- [ ] **Division markup:** Update older division types.
+  - Before: `<div type="chapter" n="4">`
+  - After: `<div type="textpart" subtype="chapter" n="4">`
+
+- [ ] **Numbering and completeness:** Check division order, missing or duplicated sections, and incorrectly combined sections. Preserve intentional gaps in abridged editions.
+
+- [ ] **Text breaks:** Verify division boundaries against the print, especially automatically inserted breaks.
+
+- [ ] **Division citation bases:** Check `xml:base` at each level of the hierarchy.
+  - Chapter: `<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1351.phi001.perseus-lat2" n="4">`
+  - Section: `<div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi1351.phi001.perseus-lat2:4" n="1">`
+
+- [ ] **Citation compatibility:** Ensure nesting agrees with the header’s citation declarations.
+
+### Milestones
+
+- [ ] **Placement:** Check that milestones occur within paragraphs at the correct point, rather than at the end of the preceding paragraph.
+
+- [ ] **Identification and sequence:** Check `unit`, clear `n` values, and numbering against the source.
+  - `<p>Text... <milestone unit="section" n="2"/> Text...</p>`
+
+### Headings and Paragraphs
+
+- [ ] **Headings:** Verify wording, placement, and rendering against the print. Preserve the edition’s title.
+  - `<head rend="align(center)">De Vita et Moribus Iulii Agricolae</head>`
+
+- [ ] **Paragraph boundaries:** Verify printed paragraph breaks. A citation boundary does not necessarily begin a new paragraph.
+
+- [ ] **Rendering:** Check indentation and any exceptions.
+  - Indented paragraph: `<p rend="align(indent)">Text...</p>`
+  - A section continuing a printed paragraph may use `<p>` without indentation.
+
+- [ ] **Whitespace:** Preserve word separation when changing line wrapping or inline markup.
+
+### Quotations and Apostrophes
+
+- [ ] **Quotation markup:** Check quotation boundaries, nesting, rendering, and language. `type` attributes are optional.
+  - Spoken quotation: `<q rend="double">Text...</q>`
+  - Citation: `<quote rend="single" xml:lang="grc">Text...</quote>`
+
+- [ ] **Continuing quotations:** When a `<q>` or `<quote>` spans multiple containers, encode separate segments and include `merge` on continuation segments.
+  - First segment: `<q rend="single">Text...</q>`
+  - Continuation: `<q rend="single; merge">Text...</q>`
+
+- [ ] **Quotation rendering:** Review `single`, `double`, `align(blockquote)`, `spacing`, and `smallcaps` as appropriate. Remove literal quotation marks when markup supplies them.
+
+- [ ] **Apostrophes:** Replace straight text apostrophes with `’` (U+2019), preserving quotation marks used in XML syntax.
+
+### Numbers and Roman Numerals
+
+- [ ] **Roman numerals:** Check `<num>` markup, accurate `n` values, lowercase Unicode characters, overlines, and `rend="smallcaps"`. Remove underscores or obsolete notation.
+  - `<num n="800" rend="smallcaps">dccc</num>`
+  - `<num n="800000" rend="smallcaps">ⅾ̅ⅽ̅ⅽ̅ⅽ̅</num>`
+
+- [ ] **Greek numerals:** Mark Greek numerals with `xml:lang="grc"` and keep them distinct from Roman numerals.
+
+### Notes and Dates
+
+- [ ] **Notes:** Preserve content and attachment to the correct passage. Review older attributes and assign responsibility where possible; placement is optional.
+  - `<note place="inline" resp="perseus">Text...</note>`
+
+- [ ] **Dates:** Check that `when` agrees with the displayed date.
+  - `<date when="0093">A. D. 93</date>`
+
+### Characters and Stray Marks
+
+- [ ] **Hyphens and digits:** Check disconnected hyphens, remnants of line-end hyphenation, and stray page or footnote numbers. Preserve meaningful characters.
+
+- [ ] **Unicode and diacritics:** Check unexpected symbols, replacement characters, malformed sequences, and meaningful diacritics against the print.
+
+- [ ] **Legacy entities:** Replace obsolete named entities and decimal or hexadecimal character references with Unicode where appropriate. Preserve required XML escaping.
+  - Character reference: `&#x2019;` → `’`
+  - Required escaping: `&amp;` for a literal ampersand.
+
+### Source Fidelity and Critical Markup
+
+- [ ] **Edition readings:** Verify wording, word order, spelling, punctuation, and abbreviations against the particular edition. Distinguish OCR errors from intentional readings.
+
+- [ ] **Critical markup:** Check brackets, daggers, and other editorial signs against the edition’s conventions. Encode their meaning appropriately and avoid omitted or duplicated signs.
+  - Editorial intervention: `<add>...</add>` or `<del>...</del>`, as appropriate.
+  - Paired alternatives: `<choice>...</choice>` with appropriate child elements.
+
+- [ ] **Typographical corrections:** Verify suspected errors against the source before correcting them.
+
+- [ ] **Text preservation:** Compare old and new text for unintended additions, omissions, or alterations, accounting for markup and formatting changes.
+
+### Validation
+
+- [ ] **XML:** Check well-formedness, element and attribute spelling, and nesting.
+- [ ] **Schema:** Validate against the declared EpiDoc schema.
+- [ ] **Citations:** Confirm that citation patterns resolve to the intended divisions.
