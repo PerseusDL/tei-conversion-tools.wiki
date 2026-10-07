@@ -1,3 +1,6 @@
+> [!NOTE]
+> Apply the checks relevant to the file and source edition. The markup examples illustrate project conventions, not changes required in every text. This checklist is a sample review and does not cover every encoding nuance.
+
 ## Table of Contents
 
 - [TEI Header Review Checklist](#tei-header-review-checklist)
@@ -42,7 +45,7 @@
 
 - [ ] **Source bibliography:** Verify the source title, editors, translators, publication place, publisher, and date.
 - [ ] **Volume information:** Record the volume in `<biblScope unit="volume">`, where applicable.
-- [ ] **Contents:** Adding volume contents for multiword volumes may included in <biblScope n="contents"> if useful.
+- [ ] **Contents:** Record the contents of multi-work volumes in `<biblScope n="contents">` if useful.
 - [ ] **Series information:** Record the series in `<series>`, where applicable.
 - [ ] **Source links:** Check that references point to the correct source edition and location.
 
@@ -52,7 +55,7 @@
 - [ ] **CTS pointer pattern:** Check the citation level, `matchPattern`, `replacementPattern`, and explanatory text against the actual body structure.
 - [ ] **Reference states:** Check that `<refState>` entries describe the citation hierarchy; review obsolete or commented-out declarations.
 - [ ] **Citation structure:** Check the `<citeStructure>` hierarchy, paths, delimiters, and attributes against the actual divisions and citation base.
-- [ ] **Consistency of citation declarations:** Ensure all reference declarations describe the same citation system. Use lowercase.
+- [ ] **Consistency of citation declarations:** Ensure all reference declarations describe the same citation system. Use lowercase citation-level labels, such as `chapter`, `book`, and `section`.
 
 ### Languages and Revision History
 
@@ -62,7 +65,6 @@
 ### Final Checks
 
 - [ ] **XML and formatting:** Check well-formedness, element and attribute spelling, nesting, indentation, and unintended whitespace changes.
-
 
 ## TEI Body Conversion Checklist
 
@@ -87,9 +89,9 @@
   - Before: `<div type="chapter" n="4">`
   - After: `<div type="textpart" subtype="chapter" n="4">`
 
-- [ ] **Numbering and completeness:** Check division order, missing or duplicated sections, and incorrectly combined sections. Preserve intentional gaps in abridged editions.
+- [ ] **Numbering and completeness:** Check division numbering and order, and identify missing or duplicated divisions. Preserve intentional gaps in abridged editions.
 
-- [ ] **Text breaks:** Verify division boundaries against the print, especially automatically inserted breaks.
+- [ ] **Text breaks:** Verify division boundaries against the print, checking for incorrectly combined or split sections and misplaced automatically inserted breaks.
 
 - [ ] **Division citation bases:** Check `xml:base` at each level of the hierarchy.
   - Chapter: `<div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi1351.phi001.perseus-lat2" n="4">`
@@ -109,7 +111,7 @@
 - [ ] **Headings:** Verify wording, placement, and rendering against the print. Preserve the edition’s title.
   - `<head rend="align(center)">De Vita et Moribus Iulii Agricolae</head>`
 
-- [ ] **Paragraph boundaries:** Verify printed paragraph breaks. A citation boundary does not necessarily begin a new paragraph.
+- [ ] **Paragraph boundaries:** Verify printed paragraph breaks. Separate `<p>` elements required by section divisions may represent a continuing printed paragraph.
 
 - [ ] **Rendering:** Check indentation and any exceptions.
   - Indented paragraph: `<p rend="align(indent)">Text...</p>`
@@ -119,11 +121,11 @@
 
 ### Quotations and Apostrophes
 
-- [ ] **Quotation markup:** Check quotation boundaries, nesting, rendering, and language. `type` attributes are optional.
+- [ ] **Quotation markup:** Check quotation boundaries, nesting, and language. `type` attributes are optional.
   - Spoken quotation: `<q rend="double">Text...</q>`
   - Citation: `<quote rend="single" xml:lang="grc">Text...</quote>`
 
-- [ ] **Continuing quotations:** When a `<q>` or `<quote>` spans multiple containers, encode separate segments and include `merge` on continuation segments.
+- [ ] **Continuing quotations:** When a `<q>` or `<quote>` spans multiple containers, encode separate segments and include `merge` in the `rend` value on continuation segments.
   - First segment: `<q rend="single">Text...</q>`
   - Continuation: `<q rend="single; merge">Text...</q>`
 
@@ -159,13 +161,11 @@
 
 ### Source Fidelity and Critical Markup
 
-- [ ] **Edition readings:** Verify wording, word order, spelling, punctuation, and abbreviations against the particular edition. Distinguish OCR errors from intentional readings.
+- [ ] **Source fidelity:** Verify wording, word order, spelling, punctuation, and abbreviations against the particular edition. Check suspected errors against the print before correcting them; preserve intentional editorial readings.
 
-- [ ] **Critical markup:** Check brackets, daggers, and other editorial signs against the edition’s conventions. Encode their meaning appropriately and avoid omitted or duplicated signs.
+- [ ] **Critical markup:** Check square brackets, angle brackets, daggers, and other editorial signs against the edition’s conventions. Encode their meaning appropriately and avoid omitted or duplicated signs.
   - Editorial intervention: `<add>...</add>` or `<del>...</del>`, as appropriate.
   - Paired alternatives: `<choice>...</choice>` with appropriate child elements.
-
-- [ ] **Typographical corrections:** Verify suspected errors against the source before correcting them.
 
 - [ ] **Text preservation:** Compare old and new text for unintended additions, omissions, or alterations, accounting for markup and formatting changes.
 
